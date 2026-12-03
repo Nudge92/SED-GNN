@@ -66,6 +66,14 @@ statistics; it is recorded here so a reader can disagree with it. The author
 sought no written authorization from the rights holders, and this repository
 should not be read as having one.
 
+## Scope of the MIT licence
+
+[`LICENSE`](LICENSE) is the unmodified MIT text, so that GitHub and automated
+licence scanners identify it correctly. Its grant covers the **code,
+documentation and aggregate result tables in this repository only**. It does
+not, and cannot, cover the third-party datasets the code was run on: those are
+not redistributed here, and their terms are the ones set out above.
+
 ## Third-party software
 
 The code here is MIT licensed and vendors no third-party source. It imports:
