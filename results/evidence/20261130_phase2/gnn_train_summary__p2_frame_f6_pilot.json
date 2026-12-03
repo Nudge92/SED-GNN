@@ -1,0 +1,55 @@
+{
+  "cuda_available": true,
+  "device": "cuda",
+  "endpoint": "pKd",
+  "evidence_status": "real experimental targets",
+  "fold_sizes": {
+    "external_test": 44,
+    "test": 159,
+    "train": 587,
+    "val": 190
+  },
+  "frames_per_system": 6,
+  "global_columns": [],
+  "history": {
+    "0": [
+      {
+        "epoch": 0,
+        "train_loss": 1.2971345859248253,
+        "val_mae": 1.4319387291090073
+      },
+      {
+        "epoch": 1,
+        "train_loss": 1.2017289381315868,
+        "val_mae": 1.4836335417720916
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.1996254872283563,
+        "val_mae": 1.2794383701955538
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.1657563208223525,
+        "val_mae": 1.3413056250603388
+      }
+    ]
+  },
+  "is_synthetic": false,
+  "mixed_precision_active": true,
+  "model_kind": "frame_gnn",
+  "model_name": "p2_frame_f6_pilot",
+  "n_global_features": 0,
+  "n_parameters": 500998,
+  "n_systems_with_wrong_frame_count": 0,
+  "n_systems_without_graphs": 3090,
+  "n_train_available": 587,
+  "n_train_used": 587,
+  "seeds": [
+    0
+  ],
+  "split_hash": "66b97d606622666f5b1dd054f2f11a1a5d64b131709c5672d6e35ed670f6bd23",
+  "split_scheme": "cold_protein",
+  "train_fraction": 1.0,
+  "wall_seconds": 182.59531450271606
+}

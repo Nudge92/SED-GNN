@@ -1,0 +1,31 @@
+# 교사 4종 재학습 (2026-12-01) — 사전등록: docs/13_GPU재학습_사전등록.md
+#
+# 바뀐 것은 둘뿐이다.
+#   1) val MAE 로 조기 종료한다 (patience 40). 옛 실행은 조기 종료가 **없어서**
+#      마지막 epoch 모델을 그대로 썼고, 발산한 seed 2(예측 표준편차 0.0000)가
+#      걸러지지 않고 "3/3 시드" 결론에 들어갔다.
+#      정적 GNN 경로는 처음부터 조기 종료를 했으므로, 이것은 두 팔을 **같게**
+#      만드는 수정이다. 테스트 점수를 보고 고른 설정이 아니다.
+#   2) epoch 상한 40 -> 150. 조기 종료가 붙었으므로 상한이 곧 비용은 아니다.
+#
+# 바뀌지 않은 것: 모델 구조(층·폭·풀링·dropout), lr, weight decay, 배치 32,
+#   max_nodes 50000, 분할, 특징, 에너지 열, shuffle_seed.
+#
+# 학생(증류)은 이번에 돌리지 않는다 — 헤드라인은 교사 4종 비교이고 학생까지
+# 넣으면 21시간이 된다. 옛 학생 결과는 보존하고 한계만 명시한다.
+#
+# 출력은 별도 폴더로 나간다. 기존 결과를 덮어쓰지 않는다.
+extends: pdbbind_all.yaml
+
+paths:
+  models: artifacts/models/pdbbind_all_b32v2
+
+distill:
+  seeds: [0, 1, 2]
+  teacher_epochs: 150
+  patience: 40
+  variants:
+    - {name: teacher_static,       dynamic: false, energy: false, students: false}
+    - {name: teacher_dynamic,      dynamic: true,  energy: false, students: false}
+    - {name: teacher_sed,          dynamic: true,  energy: true,  students: false}
+    - {name: teacher_sed_SHUFFLED, dynamic: true,  energy: true,  students: false, shuffle: true}

@@ -1,0 +1,13 @@
+{
+  "n_attempted": 25,
+  "n_both_succeeded": 25,
+  "pocket_file_vs_benchmark_max_abs_diff": 0.0,
+  "cut_minus_pocket_abs_median": 0.036538124084472656,
+  "cut_minus_pocket_abs_p90": 0.13199682235717777,
+  "cut_minus_pocket_abs_max": 0.4056835174560547,
+  "cut_minus_pocket_mean_signed": 0.04327201843261719,
+  "mae_pocket_file": 1.1960401353507784,
+  "mae_whole_protein_cut": 1.2057684526115204,
+  "n_pocket_errors": 0,
+  "n_cut_errors": 0
+}

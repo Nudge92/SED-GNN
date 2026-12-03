@@ -1,0 +1,102 @@
+{
+  "ligand": {
+    "largest_group": 988,
+    "merge_near_duplicates": false,
+    "n_acyclic_singletons": 1316,
+    "n_groups": 9428,
+    "n_near_duplicate_pairs": 54141,
+    "n_scaffold_failures": 3,
+    "near_duplicate_tanimoto": 0.8,
+    "scaffold": "BemisMurcko (rdkit MurckoScaffoldSmiles)"
+  },
+  "n_systems": 18308,
+  "protein": {
+    "alignment_cache": {
+      "path": "<LOCAL>/Project/sedgnn/artifacts/splits/pdbbind_all_alignment_cache.parquet",
+      "status": "written"
+    },
+    "alignment_mode": "local",
+    "biopython_available": true,
+    "coverage_background": {
+      "p50": 0.28719723183391005,
+      "p75": 0.7243816254416962,
+      "p90": 0.9320754716981132,
+      "p95": 0.9681978798586572,
+      "p99": 1.0
+    },
+    "coverage_threshold": 0.5,
+    "criterion_pass_rate_on_aligned_pairs": 0.1229209321318621,
+    "identity_background": {
+      "p50": 0.302491103202847,
+      "p75": 0.375,
+      "p90": 0.5,
+      "p95": 0.5882352941176471,
+      "p99": 0.9761092150170648
+    },
+    "identity_threshold": 0.3,
+    "largest_group": 963,
+    "largest_group_fraction": 0.05259995630325541,
+    "limitations": [
+      "the blast prefilter's measured recall is 0.910 (<LOCAL>/Project/sedgnn/artifacts/reports/blast_prefilter_validation.json), so about 9.0% of pairs that meet the identity/coverage/length criterion are never aligned. Those pairs cannot merge their clusters, so protein groups are under-merged and the cold-protein and cold-both splits are optimistic by that amount. The misses measured on PDBbind 5,000 sat at the edge of the criterion (identity p50 0.310, alignment length p50 63), not in the middle of it",
+      "single linkage puts 92.2% of systems in one group (representative linkage on the same pair table: 5.3%). Similarity was chained through intermediates, which is why representative linkage is the default",
+      "the joint criterion accepts 12.3% of all aligned pairs, which is too many to be real homology in a diverse dataset"
+    ],
+    "linkage_comparison": {
+      "representative": {
+        "largest_group": 963,
+        "largest_group_fraction": 0.05259995630325541,
+        "n_groups": 1721,
+        "top5_sizes": [
+          963,
+          727,
+          698,
+          645,
+          450
+        ]
+      },
+      "single": {
+        "largest_group": 16877,
+        "largest_group_fraction": 0.9218374481101158,
+        "n_groups": 525,
+        "top5_sizes": [
+          16877,
+          38,
+          32,
+          31,
+          29
+        ]
+      }
+    },
+    "linkage_used": "representative",
+    "method": "exact_construct_hash + blastp_prefilter(evalue=1000.0,word_size=3,threshold=9) + biopython_local_alignment_per_chain_pair + representative_linkage",
+    "n_construct_groups_without_sequence": 2,
+    "n_exact_construct_groups": 12169,
+    "n_groups": 1721,
+    "n_pairs_aligned": 7758044,
+    "n_pairs_candidate": 74011861,
+    "n_pairs_joined": 953626,
+    "n_representatives": 12167,
+    "n_workers": 14,
+    "pair_table_is_complete": false,
+    "prefilter": {
+      "backend": "blastp",
+      "evalue": 1000.0,
+      "n_all_pairs": 74011861,
+      "n_candidate_pairs": 7758044,
+      "n_fasta_records": 19367,
+      "n_hsp_lines": 24612133,
+      "n_representatives": 12167,
+      "status": "ok",
+      "survival_fraction": 0.10482163122475734,
+      "threads": 14,
+      "version": "blastp: 2.12.0+",
+      "word_size": 3,
+      "word_threshold": 9
+    },
+    "stage1_keys": {
+      "from_chain_sequences": 18306,
+      "from_protein_seq_sha256": 2,
+      "isolated_no_sequence_at_all": 0
+    }
+  }
+}

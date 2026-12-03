@@ -1,0 +1,2 @@
+variant,model,frames,n_train,n_val,n_test,n_external,n_parameters,seconds,peak_vram_mib,device
+C6,p2_frame_f6_remote_s2,6,587,190,159,44,500998,2481.2,3514.8,cuda

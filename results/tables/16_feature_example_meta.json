@@ -1,0 +1,11 @@
+{
+  "system_id": "pdbbind:1k1i:FD1",
+  "fold": "external_test (never trained on)",
+  "predicted_pKd_static_ligand_mean_of_3_seeds": 6.0585,
+  "experimental_pKd": "withheld: individual PDBbind measurement",
+  "n_feature_columns_total": 455,
+  "n_feature_columns_present": 453,
+  "has_md": true,
+  "has_energy": true,
+  "md_n_replicas": 3.0
+}

@@ -1,0 +1,13 @@
+model,seed,학습오차_첫,학습오차_끝,돈_epoch,best_epoch,best_val_MAE
+teacher_static,0,,,,,
+teacher_static,1,,,,,
+teacher_static,2,,,,,
+teacher_dynamic,0,,,,,
+teacher_dynamic,1,,,,,
+teacher_dynamic,2,,,,,
+teacher_sed,0,,,,,
+teacher_sed,1,,,,,
+teacher_sed,2,,,,,
+teacher_sed_SHUFFLED,0,,,,,
+teacher_sed_SHUFFLED,1,,,,,
+teacher_sed_SHUFFLED,2,,,,,

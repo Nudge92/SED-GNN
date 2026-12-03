@@ -1,0 +1,20 @@
+# Dynamic teacher 설정 (후속 단계). 사용자 지시로 XGBoost -> Static GNN 다음 순서다.
+# MD 앙상블이 있는 데이터(PLAS-20k 등)가 확보된 뒤에 유효하다.
+extends: base.yaml
+
+dataset:
+  name: synthetic_v1
+  source: synthetic_fixture
+  root: data/fixtures/synthetic_v1
+
+model:
+  kind: dynamic_teacher
+  status: not_implemented_yet     # `python -m sedgnn distill` 가 이 사실을 알리고 종료한다
+  planned:
+    frame_encoder: shared static GNN
+    energy_branch: masked MLP over component means
+    pooling: [mean_within_replica, attention_within_replica]
+    heads: [pKd, pKi, pIC50, logvar]
+    notes: >
+      attention pooling 은 학습된 가중 평균이지 열역학적 분배함수가 아니다.
+      MM-PBSA 점수에 Boltzmann 가중을 기본으로 적용하지 않는다.

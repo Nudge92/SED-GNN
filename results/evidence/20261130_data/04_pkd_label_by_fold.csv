@@ -1,0 +1,6 @@
+fold,size,mean,std
+discarded,2811,5.955,1.849
+external_test,107,5.923,1.931
+test,757,5.596,1.611
+train,2410,5.846,1.656
+val,798,5.628,1.617

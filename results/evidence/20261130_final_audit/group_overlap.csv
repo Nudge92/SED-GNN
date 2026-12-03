@@ -1,0 +1,13 @@
+set,axis,fold,n_groups_fold,n_groups_train,n_groups_shared,n_systems_in_shared,pct_systems
+split_all,protein_group,test,435,604,0,0,0.0
+split_all,protein_group,external_test,48,604,0,0,0.0
+split_all,protein_group,val,434,604,0,0,0.0
+split_all,ligand_group,test,917,4015,229,492,36.90922730682671
+split_all,ligand_group,external_test,237,4015,0,0,0.0
+split_all,ligand_group,val,913,4015,194,480,36.03603603603604
+pkd_used,protein_group,test,322,460,0,0,0.0
+pkd_used,protein_group,external_test,30,460,0,0,0.0
+pkd_used,protein_group,val,313,460,0,0,0.0
+pkd_used,ligand_group,test,522,1524,131,284,37.51651254953765
+pkd_used,ligand_group,external_test,95,1524,0,0,0.0
+pkd_used,ligand_group,val,540,1524,116,292,36.68341708542714

@@ -1,0 +1,8 @@
+block,n_columns
+MD summary (md_),212
+computed energy (en_),152
+protein composition (prot_),25
+static interface geometry (st_),24
+fusion / cross-block (fus_),18
+meta and availability flags,12
+ligand descriptors (lig_),12

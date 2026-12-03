@@ -1,0 +1,31 @@
+# GPU environment: GNN training, distillation, Phase 2 frame models, Phase 3
+# auxiliary-loss models. Everything else can run in env/environment.yml.
+#
+# Measured on this project: 1 GNN epoch takes 18.6 s here and 417 s in the CPU
+# environment. Check `torch.version.cuda` is not None after installing -- a CPU
+# build installed into this environment looks identical until it is 22x slower.
+name: sedgnn_gpu
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.15
+  - numpy=2.4.6
+  - pandas=2.3.3
+  - scipy=1.17.1
+  - scikit-learn=1.8.0
+  - py-xgboost=3.2.0
+  - pyarrow=23.0.0
+  - pyyaml=6.0.3
+  - rdkit=2024.09.2
+  - matplotlib-base=3.10.9
+  - biopython=1.87
+  - h5py=3.16.0
+  - freesasa
+  - pytest=9.2.0
+  - pip
+  - pip:
+      # The published GNN runs used this CUDA build. A 24 GB card is not
+      # required: the local runs fit in 8 GB at batch_size 16.
+      - torch==2.6.0+cu124
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - -e ..

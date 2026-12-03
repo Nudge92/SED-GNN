@@ -1,0 +1,15 @@
+실행,model,n짝,군집,시드수,차이,CI하,CI상,p순열,p_BH,판정
+옛,student_control__teacher_sed,757,322,3,0.1753,0.1097,0.2442,0.0,0.0,static_ligand 보다 못함
+옛,student_distilled__teacher_sed,757,322,3,0.1172,0.0525,0.1877,0.0004,0.0004,static_ligand 보다 못함
+옛,teacher_dynamic,757,322,3,0.1416,0.0781,0.2061,0.0,0.0,static_ligand 보다 못함
+옛,teacher_sed,757,322,3,0.1474,0.0865,0.211,0.0,0.0,static_ligand 보다 못함
+옛,teacher_sed_SHUFFLED,757,322,3,0.1432,0.0731,0.2166,0.0,0.0,static_ligand 보다 못함
+옛,teacher_static,757,322,3,0.1349,0.0734,0.199,0.0,0.0,static_ligand 보다 못함
+새(전체시드),teacher_dynamic,757,322,3,0.0953,0.0389,0.1574,0.0026,0.0026,static_ligand 보다 못함
+새(전체시드),teacher_sed,757,322,3,0.1356,0.0739,0.2015,0.0,0.0,static_ligand 보다 못함
+새(전체시드),teacher_sed_SHUFFLED,757,322,3,0.1367,0.0656,0.2154,0.0,0.0,static_ligand 보다 못함
+새(전체시드),teacher_static,757,322,3,0.1254,0.064,0.1917,0.0,0.0,static_ligand 보다 못함
+새(실패시드 제외),teacher_dynamic,757,322,3,0.0953,0.0389,0.1574,0.0026,0.0026,static_ligand 보다 못함
+새(실패시드 제외),teacher_sed,757,322,3,0.1356,0.0739,0.2015,0.0,0.0,static_ligand 보다 못함
+새(실패시드 제외),teacher_sed_SHUFFLED,757,322,3,0.1367,0.0656,0.2154,0.0,0.0,static_ligand 보다 못함
+새(실패시드 제외),teacher_static,757,322,3,0.1254,0.064,0.1917,0.0,0.0,static_ligand 보다 못함

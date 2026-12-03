@@ -1,0 +1,16 @@
+# pip equivalent of env/environment.yml (CPU analysis environment).
+# conda is the tested route; rdkit in particular is easier from conda-forge.
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.8.0
+xgboost==3.2.0
+pyarrow==23.0.0
+PyYAML==6.0.3
+rdkit==2024.9.2
+torch==2.8.0
+matplotlib==3.10.9
+biopython==1.87
+h5py==3.16.0
+freesasa==2.2.1
+pytest==9.2.0

@@ -1,0 +1,68 @@
+{
+  "batch_size_complexes": 4,
+  "cohort_systems": 2580,
+  "epochs": 60,
+  "frames_on_disk": 6,
+  "free_vram_before_mib": 7551,
+  "max_nodes_per_batch": 20000,
+  "runs": [
+    {
+      "device": "cuda",
+      "frames": 1,
+      "model": "p2_static_crystal",
+      "n_external": 44,
+      "n_parameters": 500869,
+      "n_test": 159,
+      "n_train": 587,
+      "n_val": 190,
+      "peak_vram_mib": 651.4,
+      "seconds": 190.9,
+      "variant": "A"
+    },
+    {
+      "device": "cuda",
+      "frames": 1,
+      "model": "p2_md_summary",
+      "n_external": 44,
+      "n_parameters": 504709,
+      "n_test": 159,
+      "n_train": 587,
+      "n_val": 190,
+      "peak_vram_mib": 651.9,
+      "seconds": 379.4,
+      "variant": "B"
+    },
+    {
+      "device": "cuda",
+      "frames": 1,
+      "model": "p2_frame_f1",
+      "n_external": 44,
+      "n_parameters": 500998,
+      "n_test": 159,
+      "n_train": 587,
+      "n_val": 190,
+      "peak_vram_mib": 690.0,
+      "seconds": 705.7,
+      "variant": "C1"
+    },
+    {
+      "device": "cuda",
+      "frames": 6,
+      "model": "p2_frame_f6",
+      "n_external": 44,
+      "n_parameters": 500998,
+      "n_test": 159,
+      "n_train": 587,
+      "n_val": 190,
+      "peak_vram_mib": 3717.7,
+      "seconds": 4297.0,
+      "variant": "C6"
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "total_vram_mib": 8188
+}

@@ -1,0 +1,7 @@
+model,fold,n,max_abs_diff
+tuned_static_md,test,757,0.0
+tuned_static_md,external_test,107,0.0
+tuned_static_md,val,796,0.0
+tuned_static_energy,test,757,0.0
+tuned_static_energy,external_test,107,0.0
+tuned_static_energy,val,796,0.0

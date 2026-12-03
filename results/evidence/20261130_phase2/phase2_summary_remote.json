@@ -1,0 +1,42 @@
+{
+  "cohort_same_across_variants": true,
+  "test_systems": {
+    "p2_frame_f1": 159,
+    "p2_frame_f6": 159,
+    "p2_md_summary": 159,
+    "p2_static_crystal": 159
+  },
+  "gate0_failed_model_fold": [
+    "p2_frame_f1|external_test",
+    "p2_frame_f6|external_test",
+    "p2_frame_f6|train",
+    "p2_static_crystal|external_test",
+    "p2_static_crystal|train"
+  ],
+  "n_interpretable_predavg": 5,
+  "n_not_interpretable_predavg": 5,
+  "centred_difference": {
+    "test": {
+      "최대차": 0.5156249999999996,
+      "중앙차": 0.0625,
+      "중심화_최대차": 0.5654153563941304,
+      "중심화_중앙차": 0.043959643605869125,
+      "상수오프셋인가": false
+    },
+    "external_test": {
+      "최대차": 0.29166666666666696,
+      "중앙차": 0.07291666666666652,
+      "중심화_최대차": 0.26775568181818077,
+      "중심화_중앙차": 0.04166666666666652,
+      "상수오프셋인가": false
+    }
+  },
+  "n_verdicts_predavg": 10,
+  "n_significant_predavg": 0,
+  "n_significant_predavg_interpretable": 0,
+  "n_verdicts_perseed": 30,
+  "n_significant_perseed": 0,
+  "n_axes_exceeding_seed_spread": 0,
+  "n_direction_consistent": 3,
+  "n_direction_combos": 10
+}

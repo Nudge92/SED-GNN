@@ -1,0 +1,4 @@
+endpoint,discarded,external_test,test,train,val
+pIC50,3518,0,301,2362,263
+pKd,2811,107,757,2410,798
+pKi,2585,178,253,1261,227

@@ -1,0 +1,5 @@
+comparison,fold,baseline_model,baseline_mae,augmented_model,augmented_mae,delta_mae,baseline_seed_spread,augmented_seed_spread
+static+ligand -> +energy,test,static_ligand,1.095239448436524,static_ligand_energy,1.0974971965838067,0.0022577481472827,0.017411281272869,0.0124608103216874
+static+ligand -> +energy,external_test,static_ligand,1.2366472317330333,static_ligand_energy,1.2713329448453203,0.034685713112287,0.0357093546962523,0.0327511113040739
+static+ligand -> +energy (SHUFFLED control),test,static_ligand,1.095239448436524,static_ligand_energy_SHUFFLED,1.0941382361176977,-0.0011012123188263,0.017411281272869,0.0153687701757356
+static+ligand -> +energy (SHUFFLED control),external_test,static_ligand,1.2366472317330333,static_ligand_energy_SHUFFLED,1.2543923120441574,0.017745080311124,0.0357093546962523,0.0212092754562622

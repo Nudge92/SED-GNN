@@ -1,0 +1,98 @@
+# 모든 설정 파일이 상속하는 기본값. 머신에 종속된 절대경로는 여기에 없다.
+run:
+  seed: 0
+
+paths:
+  data: data
+  artifacts: artifacts
+  splits: artifacts/splits
+
+features:
+  pocket_cutoff: 8.0            # 포켓 = 리간드 중원자로부터 8 A 안의 단백질 잔기
+  contact_cutoffs: [4.0, 4.5, 5.0]
+  compute_sasa: true
+  ecfp_bits: 2048
+  write_graphs: true            # 후속 GNN 단계용 그래프 NPZ 저장
+  write_md_pairs: false
+  graph_spatial_cutoff: 6.0
+  graph_max_neighbors: 24
+  graph_rbf_centers: 16
+  md:
+    candidate_cutoff: 6.0       # 후보 원자쌍: 어느 프레임에서든 이 안에 들어온 쌍
+    contact_cutoffs: [4.0, 4.5, 5.0]
+    hbond_max_da: 3.5           # D-A 거리
+    hbond_min_angle: 150.0      # D-H-A 각도 (수소가 있을 때만 적용)
+    max_candidate_pairs: 2000
+    max_frames_per_replica: 32  # 8GB VRAM / 순차처리 고려한 상한
+    stride: 1
+    rbf_centers: 8
+    rbf_max: 8.0
+    sasa_frames: 4
+    compute_sasa: true
+    n_torsions: 4
+
+split:
+  scheme: cold_protein
+  schemes: [random_grouped, cold_protein, cold_ligand, cold_both]
+  fractions: {train: 0.7, val: 0.15, test: 0.15}
+  identity_threshold: 0.30      # 단백질 군집 기준 서열 동일성
+  coverage_threshold: 0.50      # 정렬이 짧은 서열의 이 비율 이상을 덮어야 인정
+  near_duplicate_tanimoto: 0.80 # 리간드 근사 중복 진단 기준 (군집 병합은 아님)
+  merge_near_duplicates: false
+  min_fold_systems: 1
+  max_largest_group_fraction: 0.60
+  max_missing_year_fraction: 0.05
+  external_test_systems: []
+
+target:
+  endpoint: pKd
+  max_dispersion: 1.0           # 반복 측정 표준편차가 이보다 크면 제외
+  include_censored: false       # '>' '<' 는 학습 타깃에서 제외
+
+train:
+  seeds: [0, 1, 2]
+  cohorts: [full, complete_case]
+  reference_model: static_ligand
+  n_bootstrap: 2000
+  shuffled_energy_control: true
+  use_ecfp: true
+
+gnn:
+  # Static GNN (XGBoost 완성 후 단계). 8GB VRAM 기준 설정.
+  model_name: static_gnn
+  batch_size: 16                # 그래프 개수 단위
+  max_nodes_per_batch: 40000    # 큰 포켓이 섞여도 배치가 터지지 않게 하는 상한
+  epochs: 60
+  lr: 0.001
+  weight_decay: 0.01
+  grad_clip: 1.0
+  patience: 12                  # validation MAE 기준 조기 종료
+  rank_weight: 0.1
+  seeds: [0]
+  prefer_cuda: true             # CUDA 없으면 CPU로 떨어지고 경고를 남긴다
+  mixed_precision: true         # CUDA에서만 bf16, CPU에서는 무시
+  global_columns: []            # 헤드에 붙일 표 Feature. 정적 열만 허용(권한 가드 작동)
+  model:
+    hidden: 128
+    n_layers: 4
+    dropout: 0.1
+    endpoints: [pKd, pKi, pIC50]
+    predict_log_variance: false
+    pool: mean
+
+distill:
+  # Teacher -> Static Student 증류 (AGENTS.md 7E).
+  # 교사 예측은 train 안에서 단백질 군집 단위 K-fold 로 out-of-fold 로 만든다.
+  # in-fold 교사 예측을 쓰면 학생이 교사의 암기를 물려받아 비교가 무의미해진다.
+  inner_folds: 3
+  distill_weight: 1.0
+  teacher_epochs: 40
+  student_epochs: 60
+  seeds: [0]
+  student_global_columns: []   # 정적 열만. 권한 가드가 MD/에너지 열을 거부한다
+  teacher:
+    hidden: 128
+    n_layers: 4
+    dropout: 0.1
+    pooling: mean              # mean | attention (둘 다 비교하도록 설계됨)
+    modality_dropout: 0.2

@@ -1,0 +1,64 @@
+{
+  "protein": {
+    "n_edges": 37764,
+    "n_components": 180,
+    "largest_component": 3724,
+    "largest_fraction": 0.9145383104125737,
+    "n_singletons": 121,
+    "top10_sizes": [
+      3724,
+      15,
+      12,
+      12,
+      11,
+      7,
+      7,
+      6,
+      6,
+      5
+    ]
+  },
+  "ligand": {
+    "n_edges": 198720,
+    "n_components": 859,
+    "largest_component": 2376,
+    "largest_fraction": 0.5834970530451866,
+    "n_singletons": 588,
+    "top10_sizes": [
+      2376,
+      40,
+      35,
+      28,
+      23,
+      21,
+      20,
+      17,
+      16,
+      15
+    ]
+  },
+  "protein_or_ligand": {
+    "n_edges": 236484,
+    "n_components": 31,
+    "largest_component": 3999,
+    "largest_fraction": 0.9820726915520629,
+    "n_singletons": 18,
+    "top10_sizes": [
+      3999,
+      12,
+      11,
+      5,
+      5,
+      4,
+      4,
+      3,
+      3,
+      2
+    ]
+  },
+  "n_systems": 4072,
+  "identity_threshold": 0.3,
+  "tanimoto_threshold": 0.4,
+  "n_without_chain": 2,
+  "seconds": 3914.2
+}

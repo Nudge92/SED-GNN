@@ -1,0 +1,44 @@
+# 2단계 실데이터: PDBbind refined set 500개 복합체.
+# 사용자가 이미 로컬에 보유한 사본을 읽는다. 다운로드 0 GB.
+# 경로는 환경변수로 주입한다:
+#   export SEDGNN_PDBBIND_ROOT=/path/to/PDBbind_v2020_refined
+#   export SEDGNN_PDBBIND_INDEX=/path/to/index/INDEX_refined_data.2020
+extends: base.yaml
+
+dataset:
+  name: pdbbind_500
+  source: pdbbind
+  root: ${env:SEDGNN_PDBBIND_ROOT}
+  limit: 500
+  inspect_limit: 3
+  adapter_args:
+    root: ${env:SEDGNN_PDBBIND_ROOT}
+    index_file: ${env:SEDGNN_PDBBIND_INDEX}
+    set_name: refined-set
+    source_version: v2020
+
+paths:
+  processed: data/processed/pdbbind_500
+  features: artifacts/features/pdbbind_500
+  models: artifacts/models/pdbbind_500
+  reports: artifacts/reports/pdbbind_500
+
+split:
+  scheme: cold_protein
+  schemes: [random_grouped, cold_protein, cold_ligand]
+  fractions: {train: 0.6, val: 0.2, test: 0.2}
+  max_largest_group_fraction: 0.60
+  # 외부 평가셋: CASF-2016 core set 285개.
+  #   export SEDGNN_CASF_CORESET=/path/to/CASF-2016/power_scoring/CoreSet.dat
+  # ★ CASF에서 가져오는 것은 PDB ID 목록뿐이다. 구조와 친화도는 전부 PDBbind에서
+  #   읽는다. 같은 분자가 두 배포본에서 다르게 읽히기 때문이다(CASF 쪽 SDF는
+  #   X-TOOL이 쓴 비표준 V2000 + 명시적 수소). CASF의 logKa 열은 우리 파서를
+  #   교차검증하는 데만 쓴다.
+  # 이 285개와 단백질/리간드 군집을 공유하는 시스템은 학습에서 전부 제외된다.
+  external_set:
+    name: CASF-2016-core
+    casf_coreset_file: ${env:SEDGNN_CASF_CORESET:-}
+
+train:
+  seeds: [0, 1, 2]
+  n_bootstrap: 500

@@ -1,0 +1,34 @@
+variant,budget,fold,MAE,pred_sd_over_label_sd,pearson_r,learning_check_passed,panel,n_systems,batch_size,n_steps_total,final_mae,final_pred_sd_over_label_sd,memorised,duplicate_run
+frame_f1,effective batch 4,test,1.3986225270178678,0.0028207278867058,0.0590740834228625,NO,left,,,,,,,
+frame_f1,effective batch 4,external_test,1.6626118627372592,0.002573793992389,-0.0289413652382168,NO,left,,,,,,,
+frame_f1,effective batch 32,test,1.384406069994807,0.0642291825344752,0.2284535310574304,NO,left,,,,,,,
+frame_f1,effective batch 32,external_test,1.6791838324342292,0.0486834491502681,0.0466184774288513,NO,left,,,,,,,
+frame_f6,effective batch 4,test,1.390510689858772,0.1553681936790482,0.1522626325566206,YES,left,,,,,,,
+frame_f6,effective batch 4,external_test,1.6583504991008953,0.0930580846861629,0.2517318863760832,NO,left,,,,,,,
+frame_f6,effective batch 32,test,1.3763855375530087,0.1717334123906723,0.2008162826580297,YES,left,,,,,,,
+frame_f6,effective batch 32,external_test,1.6408315597069565,0.1024070883913336,0.2506586067238997,YES,left,,,,,,,
+md_summary,effective batch 4,test,1.3920056507075953,0.0190155381195214,0.200994589011756,NO,left,,,,,,,
+md_summary,effective batch 4,external_test,1.6687671657675622,0.0089427235123188,0.0118891666249805,NO,left,,,,,,,
+md_summary,effective batch 32,test,1.400342516403417,0.1229970406658712,0.093300276925628,YES,left,,,,,,,
+md_summary,effective batch 32,external_test,1.684865650616047,0.0558611529916747,0.0841857057736508,NO,left,,,,,,,
+static_crystal,effective batch 4,test,1.398229445256861,0.0041568946770465,0.1112310781836438,NO,left,,,,,,,
+static_crystal,effective batch 4,external_test,1.6647425445554411,0.0042010380994472,-0.0373245392463254,NO,left,,,,,,,
+static_crystal,effective batch 32,test,1.394343723107808,0.2112290374023795,0.1945582129383538,YES,left,,,,,,,
+static_crystal,effective batch 32,external_test,1.644961607894325,0.1342220506328406,0.2911746903100813,YES,left,,,,,,,
+frame_f1,"effective batch 32, 3 seeds",test,,0.1580430958661015,,,left,,,,,,,
+frame_f6,"effective batch 32, 3 seeds",test,,0.1407057438613541,,,left,,,,,,,
+md_summary,"effective batch 32, 3 seeds",test,,0.1888349669195723,,,left,,,,,,,
+static_crystal,"effective batch 32, 3 seeds",test,,0.1773242818692143,,,left,,,,,,,
+frame_f1,"effective batch 32, 3 seeds",external_test,,0.0906204336983814,,,left,,,,,,,
+frame_f6,"effective batch 32, 3 seeds",external_test,,0.0868915987341394,,,left,,,,,,,
+md_summary,"effective batch 32, 3 seeds",external_test,,0.1899901142152085,,,left,,,,,,,
+static_crystal,"effective batch 32, 3 seeds",external_test,,0.1004460799961322,,,left,,,,,,,
+,,,,,,,right,20.0,4.0,1500.0,1.7152,0.091,False,False
+,,,,,,,right,20.0,8.0,900.0,1.7599,0.017,False,False
+,,,,,,,right,20.0,16.0,600.0,0.7279,0.677,False,False
+,,,,,,,right,20.0,20.0,300.0,0.8715,0.618,False,True
+,,,,,,,right,20.0,20.0,300.0,0.5226,0.723,True,True
+,,,,,,,right,50.0,4.0,3900.0,1.4751,0.0,False,False
+,,,,,,,right,50.0,8.0,2100.0,1.3449,0.393,False,False
+,,,,,,,right,50.0,16.0,1200.0,1.3536,0.308,False,False
+,,,,,,,right,50.0,32.0,600.0,0.3511,0.992,True,False

@@ -1,0 +1,50 @@
+{
+  "query_fold": "test",
+  "n_query": 756,
+  "n_query_without_comparable_chain": 1,
+  "query_without_comparable_chain": [
+    "pdbbind:2lyw:13-mer"
+  ],
+  "n_others_without_comparable_chain": 2,
+  "n_pairs_aligned": 2993760,
+  "criterion": {
+    "identity": 0.3,
+    "coverage": 0.5,
+    "min_alignment_length": 50
+  },
+  "per_fold": [
+    {
+      "상대": "train",
+      "n": 756,
+      "중앙": 0.30952380952380953,
+      "ge_0_30": 502,
+      "ge_0_50": 73,
+      "ge_0_90": 46,
+      "eq_1_00": 25,
+      "최대": 1.0
+    },
+    {
+      "상대": "val",
+      "n": 756,
+      "중앙": 0.2938478143550999,
+      "ge_0_30": 301,
+      "ge_0_50": 49,
+      "ge_0_90": 25,
+      "eq_1_00": 12,
+      "최대": 1.0
+    },
+    {
+      "상대": "test",
+      "n": 756,
+      "중앙": 0.9965397923875432,
+      "ge_0_30": 657,
+      "ge_0_50": 503,
+      "ge_0_90": 474,
+      "eq_1_00": 362,
+      "최대": 1.0
+    }
+  ],
+  "n_violating_pairs": 7815,
+  "n_violating_pairs_absent_from_prefilter_cache": 4633,
+  "seconds": 827.6
+}

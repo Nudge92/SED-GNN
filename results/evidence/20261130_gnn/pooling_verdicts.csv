@@ -1,0 +1,17 @@
+모델,fold,범위,n,군집수,MAE_attention,MAE_mean,군집평균,참ΔMAE,p,p_BH,판정
+student_control__teacher_sed,test,전체,757,322,1.4044,1.4044,0.0,0.0,1.0,1.0,구분 안 됨
+student_control__teacher_sed,test,MD보유,158,99,1.4709,1.4709,0.0,0.0,1.0,1.0,구분 안 됨
+student_control__teacher_sed,external_test,전체,107,30,1.4986,1.4986,0.0,0.0,1.0,1.0,구분 안 됨
+student_control__teacher_sed,external_test,MD보유,44,23,1.5939,1.5939,0.0,0.0,1.0,1.0,구분 안 됨
+student_distilled__teacher_sed,test,전체,757,322,1.259,1.2033,0.0349,0.0557,0.0454,0.7264,구분 안 됨
+student_distilled__teacher_sed,test,MD보유,158,99,1.3379,1.3015,0.0311,0.0364,0.4015,1.0,구분 안 됨
+student_distilled__teacher_sed,external_test,전체,107,30,1.3793,1.4231,-0.0303,-0.0438,0.56975,1.0,구분 안 됨
+student_distilled__teacher_sed,external_test,MD보유,44,23,1.4693,1.55,-0.036,-0.0807,0.60205,1.0,구분 안 됨
+teacher_sed,test,전체,757,322,1.2724,1.2766,0.0022,-0.0042,0.90145,1.0,구분 안 됨
+teacher_sed,test,MD보유,158,99,1.3703,1.3522,-0.001,0.0181,0.98335,1.0,구분 안 됨
+teacher_sed,external_test,전체,107,30,1.4699,1.4182,0.0355,0.0517,0.46895,1.0,구분 안 됨
+teacher_sed,external_test,MD보유,44,23,1.4597,1.4691,-0.0237,-0.0094,0.76655,1.0,구분 안 됨
+teacher_static,test,전체,757,322,1.218,1.2281,-0.0231,-0.0102,0.20815,1.0,구분 안 됨
+teacher_static,test,MD보유,158,99,1.4034,1.4331,-0.0248,-0.0298,0.50095,1.0,구분 안 됨
+teacher_static,external_test,전체,107,30,1.5592,1.504,0.0446,0.0552,0.456,1.0,구분 안 됨
+teacher_static,external_test,MD보유,44,23,1.6045,1.6384,-0.0388,-0.0339,0.6133,1.0,구분 안 됨

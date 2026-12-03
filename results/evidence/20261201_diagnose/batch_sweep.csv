@@ -1,0 +1,10 @@
+n_systems,batch_size,n_steps_total,final_mae,final_pred_sd_over_label_sd,memorised,duplicate_run
+20,4,1500,1.7152,0.091,False,False
+20,8,900,1.7599,0.017,False,False
+20,16,600,0.7279,0.677,False,False
+20,20,300,0.8715,0.618,False,True
+20,20,300,0.5226,0.723,True,True
+50,4,3900,1.4751,0.0,False,False
+50,8,2100,1.3449,0.393,False,False
+50,16,1200,1.3536,0.308,False,False
+50,32,600,0.3511,0.992,True,False

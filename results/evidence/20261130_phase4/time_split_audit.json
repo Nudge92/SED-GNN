@@ -1,0 +1,39 @@
+{
+  "split": "time2014",
+  "cutoff_year": 2014,
+  "test_n_pkd_rows": 584,
+  "test_clusters_disjoint_from_train": true,
+  "test_year_violations": 0,
+  "researcher_exposure": {
+    "note": "시간분할 test 466개(pKd 라벨)는 전부 예전 fold 에 있던 시스템이다",
+    "old_fold_counts": {
+      "val": 173,
+      "test": 165,
+      "train": 128,
+      "discarded": 0
+    },
+    "never_seen_before": 0,
+    "verdict": "새 독립 평가셋 아님 → 탐색적으로만 보고"
+  },
+  "external_contamination": {
+    "cold_protein": {
+      "external": 285,
+      "protein_cluster_shared": 0,
+      "systems_contaminated": 0,
+      "pct": 0.0
+    },
+    "time2014": {
+      "external": 285,
+      "protein_cluster_shared": 40,
+      "systems_contaminated": 237,
+      "pct": 83.2,
+      "ligand_cluster_shared": 123
+    },
+    "external_mae_static_ligand": {
+      "cold_protein": 1.2366,
+      "time2014": 1.056,
+      "delta": -0.1806
+    },
+    "verdict": "★★ 같은 모델·같은 외부셋인데 0.18 log 차이가 난다. 원인은 모델이 아니라 '비슷한 단백질을 학습에 허용했는가' 하나다. 이 프로젝트가 측정한 어떤 모델링 효과(≤0.06)보다 3배 크다. time2014 의 external 숫자는 읽지 말 것."
+  }
+}

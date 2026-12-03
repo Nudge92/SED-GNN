@@ -1,0 +1,9 @@
+stage,count,kind,exclusion_reason
+index records,19443,stage,
+systems after curation,18308,stage,
+,1071,reason,covalent_ligand_suspected
+,29,reason,unsupported_elements
+,26,reason,mol2_relaxed_smiles_failed
+,4,reason,native_parser_crash
+,4,reason,mol2_relaxed_failed
+,1,reason,ligand_not_in_pocket

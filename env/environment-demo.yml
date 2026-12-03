@@ -1,0 +1,24 @@
+# Demo environment: the Streamlit app only.
+#
+# Kept separate from the analysis environments on purpose. Installing Streamlit
+# into the environment that produced the results risks changing a dependency
+# that the numbers were computed with.
+name: sedgnn_demo
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.15
+  - numpy=2.4.6
+  - pandas=2.3.3
+  - scipy=1.17.1
+  - scikit-learn=1.8.0
+  - py-xgboost=3.2.0
+  - pyarrow=23.0.0
+  - pyyaml=6.0.3
+  - rdkit=2024.09.2
+  - pip
+  - pip:
+      - torch==2.8.0
+      - streamlit==1.67.0
+      - py3Dmol==3.0.0
+      - -e ..

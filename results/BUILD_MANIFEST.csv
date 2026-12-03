@@ -1,0 +1,586 @@
+source,action,dest,reason
+pyproject.toml,adjust,pyproject.toml,pointed at an environment file that exists in the public copy
+pyproject.toml,adjust,pyproject.toml,MDAnalysis is imported by no module (checked); moved to an extra
+pyproject.toml,adjust,pyproject.toml,declare the demo extra; explain the MDAnalysis entry
+scripts/audit_recompute_metrics.py,adjust,scripts/audit_recompute_metrics.py,wrote into a session scratch directory that no longer exists; repo-relative now
+src/sedgnn/cli.py,adjust,src/sedgnn/cli.py,CLI help text is the first thing a reader runs: English
+src/sedgnn/cli.py,adjust,src/sedgnn/cli.py,CLI help text is the first thing a reader runs: English
+src/sedgnn/cli.py,adjust,src/sedgnn/cli.py,CLI help text is the first thing a reader runs: English
+src/sedgnn/cli.py,adjust,src/sedgnn/cli.py,CLI help text is the first thing a reader runs: English
+artifacts/splits/*.json,aggregate,results/splits/split_manifest_summary.json,fold sizes + split_hash only; membership withheld
+DATA_ANALYSIS.md,copy,docs/ko/DATA_ANALYSIS.md,
+DEMO_APP/app.py,copy,demo/app.py,
+DEMO_GUIDE.md,copy,docs/ko/DEMO_GUIDE.md,
+FEATURE_ANALYSIS.md,copy,docs/ko/FEATURE_ANALYSIS.md,
+FINAL_AUDIT.md,copy,docs/ko/FINAL_AUDIT.md,path-scrubbed
+FINAL_REPORT.md,copy,docs/ko/FINAL_REPORT.md,
+FINAL_VERIFICATION.md,copy,docs/ko/FINAL_VERIFICATION.md,
+LIMITATIONS.md,copy,docs/ko/LIMITATIONS.md,
+MODEL_COMPARISON.md,copy,docs/ko/MODEL_COMPARISON.md,
+PORTFOLIO_STUDY_GUIDE.md,copy,docs/ko/PORTFOLIO_STUDY_GUIDE.md,
+SED-GNN_Development_Specs/AGENTS.md,copy,docs/ko/specs/AGENTS.md,
+SED-GNN_Development_Specs/ARCHITECTURE.md,copy,docs/ko/specs/ARCHITECTURE.md,
+SED-GNN_Development_Specs/CHANGELOG.md,copy,docs/ko/specs/CHANGELOG.md,
+SED-GNN_Development_Specs/DATA_SPEC.md,copy,docs/ko/specs/DATA_SPEC.md,
+SED-GNN_Development_Specs/EXPERIMENTS.md,copy,docs/ko/specs/EXPERIMENTS.md,
+SED-GNN_Development_Specs/PRD.md,copy,docs/ko/specs/PRD.md,
+SED-GNN_Development_Specs/README.md,copy,docs/ko/specs/README.md,
+SED-GNN_Development_Specs/REFERENCE_ORIGINAL_AGENTS.md,copy,docs/ko/specs/REFERENCE_ORIGINAL_AGENTS.md,
+SED-GNN_Development_Specs/TASKS.md,copy,docs/ko/specs/TASKS.md,
+artifacts/audit/20261129_distill/README.md,copy,results/evidence/20261129_distill/README.md,
+artifacts/audit/20261129_distill/REPORT.md,copy,results/evidence/20261129_distill/REPORT.md,
+artifacts/audit/20261129_distill/distill_summary.json,copy,results/evidence/20261129_distill/distill_summary.json,path-scrubbed
+artifacts/audit/20261129_distill/distill_verdicts_fdr.csv,copy,results/evidence/20261129_distill/distill_verdicts_fdr.csv,
+artifacts/audit/20261130_data/01_exclusions.csv,copy,results/evidence/20261130_data/01_exclusions.csv,
+artifacts/audit/20261130_data/02_endpoint_relation.csv,copy,results/evidence/20261130_data/02_endpoint_relation.csv,
+artifacts/audit/20261130_data/03_endpoint_fold.csv,copy,results/evidence/20261130_data/03_endpoint_fold.csv,
+artifacts/audit/20261130_data/04_pkd_label_by_fold.csv,copy,results/evidence/20261130_data/04_pkd_label_by_fold.csv,"columns removed: ['min', 'max'] (single measured values)"
+artifacts/audit/20261130_data/05_fold_coverage.csv,copy,results/evidence/20261130_data/05_fold_coverage.csv,
+artifacts/audit/20261130_data/06_group_size_by_fold.csv,copy,results/evidence/20261130_data/06_group_size_by_fold.csv,
+artifacts/audit/20261130_data/07_group_size_by_md.csv,copy,results/evidence/20261130_data/07_group_size_by_md.csv,
+artifacts/audit/20261130_data/08_md_cohort_vs_rest.csv,copy,results/evidence/20261130_data/08_md_cohort_vs_rest.csv,
+artifacts/audit/20261130_data/09_why_no_md_discarded.csv,copy,results/evidence/20261130_data/09_why_no_md_discarded.csv,
+artifacts/audit/20261130_data/10_graph_size.csv,copy,results/evidence/20261130_data/10_graph_size.csv,
+artifacts/audit/20261130_data/11_trajectory_accounting.csv,copy,results/evidence/20261130_data/11_trajectory_accounting.csv,
+artifacts/audit/20261130_errors/error_by_size.csv,copy,results/evidence/20261130_errors/error_by_size.csv,
+artifacts/audit/20261130_errors/error_by_target.csv,copy,results/evidence/20261130_errors/error_by_target.csv,
+artifacts/audit/20261130_features/feature_stats.csv,copy,results/evidence/20261130_features/feature_stats.csv,
+artifacts/audit/20261130_features/group_gain.csv,copy,results/evidence/20261130_features/group_gain.csv,
+artifacts/audit/20261130_features/group_permutation_val.csv,copy,results/evidence/20261130_features/group_permutation_val.csv,
+artifacts/audit/20261130_features/group_shap.csv,copy,results/evidence/20261130_features/group_shap.csv,
+artifacts/audit/20261130_features/redundant_pairs.csv,copy,results/evidence/20261130_features/redundant_pairs.csv,
+artifacts/audit/20261130_final_audit/distill_verdicts_recomputed.csv,copy,results/evidence/20261130_final_audit/distill_verdicts_recomputed.csv,
+artifacts/audit/20261130_final_audit/group_overlap.csv,copy,results/evidence/20261130_final_audit/group_overlap.csv,
+artifacts/audit/20261130_final_audit/leak_impact.csv,copy,results/evidence/20261130_final_audit/leak_impact.csv,
+artifacts/audit/20261130_final_audit/ligand_tanimoto_summary.csv,copy,results/evidence/20261130_final_audit/ligand_tanimoto_summary.csv,
+artifacts/audit/20261130_final_audit/metrics_recomputed_vs_stored.csv,copy,results/evidence/20261130_final_audit/metrics_recomputed_vs_stored.csv,
+artifacts/audit/20261130_gnn/3seed/distill_summary.json,copy,results/evidence/20261130_gnn/3seed/distill_summary.json,path-scrubbed
+artifacts/audit/20261130_gnn/3seed/seed_mae.csv,copy,results/evidence/20261130_gnn/3seed/seed_mae.csv,
+artifacts/audit/20261130_gnn/3seed/seed_spread.csv,copy,results/evidence/20261130_gnn/3seed/seed_spread.csv,
+artifacts/audit/20261130_gnn/3seed/verdicts_perseed.csv,copy,results/evidence/20261130_gnn/3seed/verdicts_perseed.csv,
+artifacts/audit/20261130_gnn/3seed/verdicts_predavg.csv,copy,results/evidence/20261130_gnn/3seed/verdicts_predavg.csv,
+artifacts/audit/20261130_gnn/3seed/verdicts_seed_agreement.csv,copy,results/evidence/20261130_gnn/3seed/verdicts_seed_agreement.csv,
+artifacts/audit/20261130_gnn/attention/distill_summary.json,copy,results/evidence/20261130_gnn/attention/distill_summary.json,path-scrubbed
+artifacts/audit/20261130_gnn/live_backup_1seed_mean/distill_summary.json,copy,results/evidence/20261130_gnn/live_backup_1seed_mean/distill_summary.json,path-scrubbed
+artifacts/audit/20261130_gnn/pooling_verdicts.csv,copy,results/evidence/20261130_gnn/pooling_verdicts.csv,
+artifacts/audit/20261130_phase1/bootstrap_500_vs_2000.csv,copy,results/evidence/20261130_phase1/bootstrap_500_vs_2000.csv,
+artifacts/audit/20261130_phase1/external_identity_summary.json,copy,results/evidence/20261130_phase1/external_identity_summary.json,
+artifacts/audit/20261130_phase1/external_identity_summary_query_test.json,copy,results/evidence/20261130_phase1/external_identity_summary_query_test.json,
+artifacts/audit/20261130_phase1/external_identity_summary_query_train.json,copy,results/evidence/20261130_phase1/external_identity_summary_query_train.json,
+artifacts/audit/20261130_phase1/report_number_check.csv,copy,results/evidence/20261130_phase1/report_number_check.csv,
+artifacts/audit/20261130_phase1/runs_manifest.csv,copy,results/evidence/20261130_phase1/runs_manifest.csv,
+artifacts/audit/20261130_phase1/scoreboard.csv,copy,results/evidence/20261130_phase1/scoreboard.csv,
+artifacts/audit/20261130_phase1/scoreboard.md,copy,results/evidence/20261130_phase1/scoreboard.md,
+artifacts/audit/20261130_phase1/seedmean_semantics.csv,copy,results/evidence/20261130_phase1/seedmean_semantics.csv,
+artifacts/audit/20261130_phase1/store_vs_scoreboard.csv,copy,results/evidence/20261130_phase1/store_vs_scoreboard.csv,
+artifacts/audit/20261130_phase1/summary.json,copy,results/evidence/20261130_phase1/summary.json,
+artifacts/audit/20261130_phase2/cohort_context.csv,copy,results/evidence/20261130_phase2/cohort_context.csv,
+artifacts/audit/20261130_phase2/effect_vs_seedspread.csv,copy,results/evidence/20261130_phase2/effect_vs_seedspread.csv,
+artifacts/audit/20261130_phase2/effect_vs_seedspread_pilot.csv,copy,results/evidence/20261130_phase2/effect_vs_seedspread_pilot.csv,
+artifacts/audit/20261130_phase2/effect_vs_seedspread_remote.csv,copy,results/evidence/20261130_phase2/effect_vs_seedspread_remote.csv,
+artifacts/audit/20261130_phase2/fix_vs_original.csv,copy,results/evidence/20261130_phase2/fix_vs_original.csv,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_frame_f1.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_frame_f1.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_frame_f1_fix1.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_frame_f1_fix1.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_frame_f1_pilot.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_frame_f1_pilot.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_frame_f1_remote_s0.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_frame_f1_remote_s0.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_frame_f1_remote_s1.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_frame_f1_remote_s1.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_frame_f1_remote_s2.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_frame_f1_remote_s2.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_frame_f6.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_frame_f6.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_frame_f6_fix1.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_frame_f6_fix1.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_frame_f6_pilot.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_frame_f6_pilot.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_frame_f6_remote_s0.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_frame_f6_remote_s0.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_frame_f6_remote_s1.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_frame_f6_remote_s1.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_frame_f6_remote_s2.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_frame_f6_remote_s2.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_md_summary.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_md_summary.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_md_summary_fix1.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_md_summary_fix1.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_md_summary_pilot.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_md_summary_pilot.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_md_summary_remote_s0.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_md_summary_remote_s0.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_md_summary_remote_s1.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_md_summary_remote_s1.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_md_summary_remote_s2.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_md_summary_remote_s2.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_static_crystal.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_static_crystal.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_static_crystal_b32.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_static_crystal_b32.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_static_crystal_fix1.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_static_crystal_fix1.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_static_crystal_pilot.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_static_crystal_pilot.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_static_crystal_remote_s0.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_static_crystal_remote_s0.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_static_crystal_remote_s1.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_static_crystal_remote_s1.json,
+artifacts/audit/20261130_phase2/gnn_train_summary__p2_static_crystal_remote_s2.json,copy,results/evidence/20261130_phase2/gnn_train_summary__p2_static_crystal_remote_s2.json,
+artifacts/audit/20261130_phase2/learning_check.csv,copy,results/evidence/20261130_phase2/learning_check.csv,
+artifacts/audit/20261130_phase2/learning_check_pilot.csv,copy,results/evidence/20261130_phase2/learning_check_pilot.csv,
+artifacts/audit/20261130_phase2/learning_check_remote.csv,copy,results/evidence/20261130_phase2/learning_check_remote.csv,
+artifacts/audit/20261130_phase2/phase2_summary.json,copy,results/evidence/20261130_phase2/phase2_summary.json,
+artifacts/audit/20261130_phase2/phase2_summary_pilot.json,copy,results/evidence/20261130_phase2/phase2_summary_pilot.json,
+artifacts/audit/20261130_phase2/phase2_summary_remote.json,copy,results/evidence/20261130_phase2/phase2_summary_remote.json,
+artifacts/audit/20261130_phase2/run_summary.json,copy,results/evidence/20261130_phase2/run_summary.json,
+artifacts/audit/20261130_phase2/run_summary_fix1.json,copy,results/evidence/20261130_phase2/run_summary_fix1.json,
+artifacts/audit/20261130_phase2/run_summary_pilot.json,copy,results/evidence/20261130_phase2/run_summary_pilot.json,
+artifacts/audit/20261130_phase2/run_summary_remote_s0.json,copy,results/evidence/20261130_phase2/run_summary_remote_s0.json,
+artifacts/audit/20261130_phase2/run_summary_remote_s1.json,copy,results/evidence/20261130_phase2/run_summary_remote_s1.json,
+artifacts/audit/20261130_phase2/run_summary_remote_s2.json,copy,results/evidence/20261130_phase2/run_summary_remote_s2.json,
+artifacts/audit/20261130_phase2/run_table.csv,copy,results/evidence/20261130_phase2/run_table.csv,
+artifacts/audit/20261130_phase2/run_table_fix1.csv,copy,results/evidence/20261130_phase2/run_table_fix1.csv,
+artifacts/audit/20261130_phase2/run_table_pilot.csv,copy,results/evidence/20261130_phase2/run_table_pilot.csv,
+artifacts/audit/20261130_phase2/run_table_remote_s0.csv,copy,results/evidence/20261130_phase2/run_table_remote_s0.csv,
+artifacts/audit/20261130_phase2/run_table_remote_s1.csv,copy,results/evidence/20261130_phase2/run_table_remote_s1.csv,
+artifacts/audit/20261130_phase2/run_table_remote_s2.csv,copy,results/evidence/20261130_phase2/run_table_remote_s2.csv,
+artifacts/audit/20261130_phase2/scoreboard_phase2.csv,copy,results/evidence/20261130_phase2/scoreboard_phase2.csv,
+artifacts/audit/20261130_phase2/scoreboard_phase2_pilot.csv,copy,results/evidence/20261130_phase2/scoreboard_phase2_pilot.csv,
+artifacts/audit/20261130_phase2/scoreboard_phase2_remote.csv,copy,results/evidence/20261130_phase2/scoreboard_phase2_remote.csv,
+artifacts/audit/20261130_phase2/verdicts_perseed.csv,copy,results/evidence/20261130_phase2/verdicts_perseed.csv,
+artifacts/audit/20261130_phase2/verdicts_perseed_pilot.csv,copy,results/evidence/20261130_phase2/verdicts_perseed_pilot.csv,
+artifacts/audit/20261130_phase2/verdicts_perseed_remote.csv,copy,results/evidence/20261130_phase2/verdicts_perseed_remote.csv,
+artifacts/audit/20261130_phase2/verdicts_predavg.csv,copy,results/evidence/20261130_phase2/verdicts_predavg.csv,
+artifacts/audit/20261130_phase2/verdicts_predavg_pilot.csv,copy,results/evidence/20261130_phase2/verdicts_predavg_pilot.csv,
+artifacts/audit/20261130_phase2/verdicts_predavg_remote.csv,copy,results/evidence/20261130_phase2/verdicts_predavg_remote.csv,
+artifacts/audit/20261130_phase3/cohort_context.csv,copy,results/evidence/20261130_phase3/cohort_context.csv,
+artifacts/audit/20261130_phase3/effect_vs_seedspread.csv,copy,results/evidence/20261130_phase3/effect_vs_seedspread.csv,
+artifacts/audit/20261130_phase3/effect_vs_seedspread_remote.csv,copy,results/evidence/20261130_phase3/effect_vs_seedspread_remote.csv,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_no_extra.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_no_extra.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_no_extra_remote_s0.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_no_extra_remote_s0.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_no_extra_remote_s1.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_no_extra_remote_s1.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_no_extra_remote_s2.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_no_extra_remote_s2.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_off.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_off.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_off_remote_s0.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_off_remote_s0.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_off_remote_s1.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_off_remote_s1.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_off_remote_s2.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_off_remote_s2.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_on.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_on.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_on_remote_s0.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_on_remote_s0.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_on_remote_s1.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_on_remote_s1.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_on_remote_s2.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_on_remote_s2.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_shuffled.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_shuffled.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_shuffled_remote_s0.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_shuffled_remote_s0.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_shuffled_remote_s1.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_shuffled_remote_s1.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_aux_shuffled_remote_s2.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_aux_shuffled_remote_s2.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_sweep_lam0.03.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_sweep_lam0.03.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_sweep_lam0.1.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_sweep_lam0.1.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_sweep_lam0.3.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_sweep_lam0.3.json,
+artifacts/audit/20261130_phase3/gnn_train_summary__p3_sweep_lam1.0.json,copy,results/evidence/20261130_phase3/gnn_train_summary__p3_sweep_lam1.0.json,
+artifacts/audit/20261130_phase3/lambda_sweep.csv,copy,results/evidence/20261130_phase3/lambda_sweep.csv,
+artifacts/audit/20261130_phase3/learning_check.csv,copy,results/evidence/20261130_phase3/learning_check.csv,
+artifacts/audit/20261130_phase3/learning_check_remote.csv,copy,results/evidence/20261130_phase3/learning_check_remote.csv,
+artifacts/audit/20261130_phase3/phase3_summary.json,copy,results/evidence/20261130_phase3/phase3_summary.json,
+artifacts/audit/20261130_phase3/phase3_summary_remote.json,copy,results/evidence/20261130_phase3/phase3_summary_remote.json,
+artifacts/audit/20261130_phase3/run_summary.json,copy,results/evidence/20261130_phase3/run_summary.json,
+artifacts/audit/20261130_phase3/run_summary_remote_s0.json,copy,results/evidence/20261130_phase3/run_summary_remote_s0.json,
+artifacts/audit/20261130_phase3/run_summary_remote_s1.json,copy,results/evidence/20261130_phase3/run_summary_remote_s1.json,
+artifacts/audit/20261130_phase3/run_summary_remote_s2.json,copy,results/evidence/20261130_phase3/run_summary_remote_s2.json,
+artifacts/audit/20261130_phase3/run_table.csv,copy,results/evidence/20261130_phase3/run_table.csv,
+artifacts/audit/20261130_phase3/run_table_remote_s0.csv,copy,results/evidence/20261130_phase3/run_table_remote_s0.csv,
+artifacts/audit/20261130_phase3/run_table_remote_s1.csv,copy,results/evidence/20261130_phase3/run_table_remote_s1.csv,
+artifacts/audit/20261130_phase3/run_table_remote_s2.csv,copy,results/evidence/20261130_phase3/run_table_remote_s2.csv,
+artifacts/audit/20261130_phase3/scoreboard_phase3.csv,copy,results/evidence/20261130_phase3/scoreboard_phase3.csv,
+artifacts/audit/20261130_phase3/scoreboard_phase3_remote.csv,copy,results/evidence/20261130_phase3/scoreboard_phase3_remote.csv,
+artifacts/audit/20261130_phase3/verdicts_perseed.csv,copy,results/evidence/20261130_phase3/verdicts_perseed.csv,
+artifacts/audit/20261130_phase3/verdicts_perseed_remote.csv,copy,results/evidence/20261130_phase3/verdicts_perseed_remote.csv,
+artifacts/audit/20261130_phase3/verdicts_predavg.csv,copy,results/evidence/20261130_phase3/verdicts_predavg.csv,
+artifacts/audit/20261130_phase3/verdicts_predavg_remote.csv,copy,results/evidence/20261130_phase3/verdicts_predavg_remote.csv,
+artifacts/audit/20261130_phase4/time2014_external.csv,copy,results/evidence/20261130_phase4/time2014_external.csv,
+artifacts/audit/20261130_phase4/time2014_test.csv,copy,results/evidence/20261130_phase4/time2014_test.csv,
+artifacts/audit/20261130_phase4/time_split_audit.json,copy,results/evidence/20261130_phase4/time_split_audit.json,
+artifacts/audit/20261130_replicas/across_stores.csv,copy,results/evidence/20261130_replicas/across_stores.csv,
+artifacts/audit/20261130_replicas/replica_mae_compare.csv,copy,results/evidence/20261130_replicas/replica_mae_compare.csv,
+artifacts/audit/20261130_replicas/within_perseed.csv,copy,results/evidence/20261130_replicas/within_perseed.csv,
+artifacts/audit/20261130_replicas/within_predavg.csv,copy,results/evidence/20261130_replicas/within_predavg.csv,
+artifacts/audit/20261130_tuning/chosen.json,copy,results/evidence/20261130_tuning/chosen.json,
+artifacts/audit/20261130_tuning/search_val.csv,copy,results/evidence/20261130_tuning/search_val.csv,
+artifacts/audit/20261130_tuning/tuned_identical_check.csv,copy,results/evidence/20261130_tuning/tuned_identical_check.csv,
+artifacts/audit/20261130_tuning/tuned_summary.csv,copy,results/evidence/20261130_tuning/tuned_summary.csv,
+artifacts/audit/20261130_tuning/tuned_verdicts.csv,copy,results/evidence/20261130_tuning/tuned_verdicts.csv,
+artifacts/audit/20261201_cross_machine/paired.csv,copy,results/evidence/20261201_cross_machine/paired.csv,
+artifacts/audit/20261201_cross_machine/per_seed.csv,copy,results/evidence/20261201_cross_machine/per_seed.csv,
+artifacts/audit/20261201_diagnose/all_trials.csv,copy,results/evidence/20261201_diagnose/all_trials.csv,
+artifacts/audit/20261201_diagnose/batch_sweep.csv,copy,results/evidence/20261201_diagnose/batch_sweep.csv,
+artifacts/audit/20261201_diagnose/diagnose_report.json,copy,results/evidence/20261201_diagnose/diagnose_report.json,"keys removed x16: ['label_min', 'label_max'] (single measured values)"
+artifacts/audit/20261201_diagnose/overfit_history.csv,copy,results/evidence/20261201_diagnose/overfit_history.csv,
+artifacts/audit/20261201_diagnose/overfit_trials.csv,copy,results/evidence/20261201_diagnose/overfit_trials.csv,"columns removed: ['label_min', 'label_max'] (single measured values)"
+artifacts/audit/20261201_diagnose/step_control.csv,copy,results/evidence/20261201_diagnose/step_control.csv,"columns removed: ['label_min', 'label_max'] (single measured values)"
+artifacts/audit/20261201_diagnose/step_control_history.csv,copy,results/evidence/20261201_diagnose/step_control_history.csv,
+artifacts/audit/20261201_finalize/docs_touch_points.csv,copy,results/evidence/20261201_finalize/docs_touch_points.csv,
+artifacts/audit/20261201_finalize/fresh_results.txt,copy,results/evidence/20261201_finalize/fresh_results.txt,
+artifacts/audit/20261201_items45/external_by_split.csv,copy,results/evidence/20261201_items45/external_by_split.csv,
+artifacts/audit/20261201_items45/item4_valclean.csv,copy,results/evidence/20261201_items45/item4_valclean.csv,
+artifacts/audit/20261201_items45/margin_decomposition.csv,copy,results/evidence/20261201_items45/margin_decomposition.csv,
+artifacts/audit/20261201_items45/margin_decomposition_by_control_seed.csv,copy,results/evidence/20261201_items45/margin_decomposition_by_control_seed.csv,
+artifacts/audit/20261201_items45/margin_vs_median.csv,copy,results/evidence/20261201_items45/margin_vs_median.csv,
+artifacts/audit/20261201_ladder/ladder_table.csv,copy,results/evidence/20261201_ladder/ladder_table.csv,
+artifacts/audit/20261201_ladder/ladder_verdicts.csv,copy,results/evidence/20261201_ladder/ladder_verdicts.csv,
+artifacts/audit/20261201_ladder/learning_check.csv,copy,results/evidence/20261201_ladder/learning_check.csv,
+artifacts/audit/20261201_scorer_selftest/learning_check_new.csv,copy,results/evidence/20261201_scorer_selftest/learning_check_new.csv,
+artifacts/audit/20261201_scorer_selftest/learning_check_old.csv,copy,results/evidence/20261201_scorer_selftest/learning_check_old.csv,
+artifacts/audit/20261201_scorer_selftest/training_health.csv,copy,results/evidence/20261201_scorer_selftest/training_health.csv,
+artifacts/audit/20261201_scorer_selftest/verdicts_vs_static_ligand.csv,copy,results/evidence/20261201_scorer_selftest/verdicts_vs_static_ligand.csv,
+artifacts/audit/20261201_serving/pocket_cut_summary.json,copy,results/evidence/20261201_serving/pocket_cut_summary.json,
+artifacts/audit/20261201_strict/split_comparison.csv,copy,results/evidence/20261201_strict/split_comparison.csv,
+artifacts/audit/20261201_strict/strict_cluster_report.json,copy,results/evidence/20261201_strict/strict_cluster_report.json,
+artifacts/audit/20261201_strict/strict_eval_counts.csv,copy,results/evidence/20261201_strict/strict_eval_counts.csv,
+artifacts/audit/20261201_strict/strict_eval_summary.json,copy,results/evidence/20261201_strict/strict_eval_summary.json,
+artifacts/audit/20261201_teachers_b32v2/learning_check_new.csv,copy,results/evidence/20261201_teachers_b32v2/learning_check_new.csv,
+artifacts/audit/20261201_teachers_b32v2/learning_check_old.csv,copy,results/evidence/20261201_teachers_b32v2/learning_check_old.csv,
+artifacts/audit/20261201_teachers_b32v2/training_health.csv,copy,results/evidence/20261201_teachers_b32v2/training_health.csv,
+artifacts/audit/20261201_teachers_b32v2/verdicts_per_seed.csv,copy,results/evidence/20261201_teachers_b32v2/verdicts_per_seed.csv,
+artifacts/audit/20261201_teachers_b32v2/verdicts_vs_static_ligand.csv,copy,results/evidence/20261201_teachers_b32v2/verdicts_vs_static_ligand.csv,
+artifacts/audit/20261201_teachers_b32v2_test/learning_check_new.csv,copy,results/evidence/20261201_teachers_b32v2_test/learning_check_new.csv,
+artifacts/audit/20261201_teachers_b32v2_test/learning_check_old.csv,copy,results/evidence/20261201_teachers_b32v2_test/learning_check_old.csv,
+artifacts/audit/20261201_teachers_b32v2_test/training_health.csv,copy,results/evidence/20261201_teachers_b32v2_test/training_health.csv,
+artifacts/audit/20261201_teachers_b32v2_test/verdicts_per_seed.csv,copy,results/evidence/20261201_teachers_b32v2_test/verdicts_per_seed.csv,
+artifacts/audit/20261201_teachers_b32v2_test/verdicts_vs_static_ligand.csv,copy,results/evidence/20261201_teachers_b32v2_test/verdicts_vs_static_ligand.csv,
+artifacts/audit/20261201_valclean/val_clean_counts.csv,copy,results/evidence/20261201_valclean/val_clean_counts.csv,
+artifacts/audit/20261201_valclean/val_clean_summary.json,copy,results/evidence/20261201_valclean/val_clean_summary.json,
+artifacts/splits/pdbbind_all_registry_stats.json,copy,results/splits/pdbbind_all_registry_stats.json,path-scrubbed
+configs/base.yaml,copy,configs/base.yaml,
+configs/baseline.yaml,copy,configs/baseline.yaml,
+configs/pdbbind_500.yaml,copy,configs/pdbbind_500.yaml,
+configs/pdbbind_all.yaml,copy,configs/pdbbind_all.yaml,
+configs/pdbbind_all_3seed.yaml,copy,configs/pdbbind_all_3seed.yaml,
+configs/pdbbind_all_attention.yaml,copy,configs/pdbbind_all_attention.yaml,
+configs/pdbbind_all_r3.yaml,copy,configs/pdbbind_all_r3.yaml,
+configs/pdbbind_all_teachers_b32v2.yaml,copy,configs/pdbbind_all_teachers_b32v2.yaml,
+configs/pdbbind_full.yaml,copy,configs/pdbbind_full.yaml,
+configs/pdbbind_pilot50.yaml,copy,configs/pdbbind_pilot50.yaml,
+configs/smoke.yaml,copy,configs/smoke.yaml,
+configs/student.yaml,copy,configs/student.yaml,
+configs/teacher.yaml,copy,configs/teacher.yaml,
+docs/01_데이터수집.md,copy,docs/ko/01_data_collection.md,
+docs/02_데이터정제.md,copy,docs/ko/02_data_curation.md,
+docs/03_feature_engineering.md,copy,docs/ko/03_feature_engineering.md,
+docs/04_모델설계.md,copy,docs/ko/04_model_design.md,
+docs/05_학습_평가.md,copy,docs/ko/05_training_and_evaluation.md,
+docs/06_결과_전체기록.md,copy,docs/ko/06_full_result_record.md,
+docs/07_Phase1_정리검증.md,copy,docs/ko/07_phase1_verification.md,
+docs/08_Phase2_사전등록.md,copy,docs/ko/08_phase2_preregistration.md,
+docs/09_쉬운개발기록.md,copy,docs/ko/09_plain_language_record.md,
+docs/10_Phase2_결과.md,copy,docs/ko/10_phase2_results.md,
+docs/11_Phase3_결과.md,copy,docs/ko/11_phase3_results.md,
+docs/12_Phase4_최종.md,copy,docs/ko/12_phase4_final.md,
+docs/13_GPU재학습_사전등록.md,copy,docs/ko/13_gpu_retrain_preregistration.md,
+docs/14_GPU재학습_결과.md,copy,docs/ko/14_gpu_retrain_results.md,
+docs/15_모델_입력과_학습방법_쉬운설명.md,copy,docs/ko/15_model_inputs_explained.md,
+docs/data_sources.md,copy,docs/ko/data_sources.md,
+docs/status_review/CURRENT_STATUS.md,copy,docs/ko/status_review_CURRENT_STATUS.md,
+docs/status_review/README.md,copy,docs/ko/status_review_README.md,
+pyproject.toml,copy,pyproject.toml,
+scripts/ai3_frame_alignment_pilot.py,copy,scripts/ai3_frame_alignment_pilot.py,
+scripts/analyze_ai3_energy.py,copy,scripts/analyze_ai3_energy.py,
+scripts/analyze_error_by_size.py,copy,scripts/analyze_error_by_size.py,
+scripts/analyze_feature_importance.py,copy,scripts/analyze_feature_importance.py,
+scripts/analyze_features.py,copy,scripts/analyze_features.py,
+scripts/analyze_phase2.py,copy,scripts/analyze_phase2.py,
+scripts/analyze_phase3.py,copy,scripts/analyze_phase3.py,
+scripts/analyze_splits_items45.py,copy,scripts/analyze_splits_items45.py,
+scripts/audit_data_analysis.py,copy,scripts/audit_data_analysis.py,
+scripts/audit_external_identity.py,copy,scripts/audit_external_identity.py,
+scripts/audit_fold_similarity.py,copy,scripts/audit_fold_similarity.py,path-scrubbed
+scripts/audit_leak_impact.py,copy,scripts/audit_leak_impact.py,path-scrubbed
+scripts/audit_recompute_metrics.py,copy,scripts/audit_recompute_metrics.py,path-scrubbed
+scripts/build_portfolio_assets.py,copy,scripts/build_portfolio_assets.py,
+scripts/check_assets_consistency.py,copy,scripts/check_assets_consistency.py,
+scripts/check_redistribution.py,copy,scripts/check_redistribution.py,
+scripts/check_replica_atom_order.py,copy,scripts/check_replica_atom_order.py,
+scripts/check_report_numbers.py,copy,scripts/check_report_numbers.py,
+scripts/compare_pred_stores.py,copy,scripts/compare_pred_stores.py,
+scripts/compare_replica_features.py,copy,scripts/compare_replica_features.py,
+scripts/compare_tuned.py,copy,scripts/compare_tuned.py,
+scripts/cross_machine_control.py,copy,scripts/cross_machine_control.py,
+scripts/diagnose_batch.py,copy,scripts/diagnose_batch.py,
+scripts/diagnose_gnn.py,copy,scripts/diagnose_gnn.py,
+scripts/diagnose_step_control.py,copy,scripts/diagnose_step_control.py,
+scripts/distill_verdicts_fdr.py,copy,scripts/distill_verdicts_fdr.py,
+scripts/feature_example.py,copy,scripts/feature_example.py,
+scripts/fetch_ai3.py,copy,scripts/fetch_ai3.py,
+scripts/fetch_ai3_trajectories.py,copy,scripts/fetch_ai3_trajectories.py,
+scripts/make_time_split.py,copy,scripts/make_time_split.py,
+scripts/measure_pocket_cut.py,copy,scripts/measure_pocket_cut.py,
+scripts/measure_prefilter_leakage.py,copy,scripts/measure_prefilter_leakage.py,
+scripts/merge_remote_seeds.py,copy,scripts/merge_remote_seeds.py,
+scripts/phase1_scoreboard.py,copy,scripts/phase1_scoreboard.py,
+scripts/run_gnn_ladder.sh,copy,scripts/run_gnn_ladder.sh,path-scrubbed
+scripts/run_pdbbind_all.sh,copy,scripts/run_pdbbind_all.sh,path-scrubbed
+scripts/run_phase2.py,copy,scripts/run_phase2.py,
+scripts/run_phase3.py,copy,scripts/run_phase3.py,
+scripts/score_ladder.py,copy,scripts/score_ladder.py,
+scripts/score_teachers_rerun.py,copy,scripts/score_teachers_rerun.py,
+scripts/seed_spread.py,copy,scripts/seed_spread.py,
+scripts/strict_eval_split.py,copy,scripts/strict_eval_split.py,
+scripts/strict_split.py,copy,scripts/strict_split.py,
+scripts/summarize_gnn_ladder.py,copy,scripts/summarize_gnn_ladder.py,
+scripts/tune_tabular.py,copy,scripts/tune_tabular.py,
+scripts/val_clean_split.py,copy,scripts/val_clean_split.py,
+scripts/validate_blast_prefilter.py,copy,scripts/validate_blast_prefilter.py,
+scripts/verify_public_no_labels.py,copy,scripts/verify_public_no_labels.py,
+src/sedgnn/__init__.py,copy,src/sedgnn/__init__.py,
+src/sedgnn/__main__.py,copy,src/sedgnn/__main__.py,
+src/sedgnn/cli.py,copy,src/sedgnn/cli.py,
+src/sedgnn/common/__init__.py,copy,src/sedgnn/common/__init__.py,
+src/sedgnn/common/config.py,copy,src/sedgnn/common/config.py,
+src/sedgnn/common/hashing.py,copy,src/sedgnn/common/hashing.py,
+src/sedgnn/common/io.py,copy,src/sedgnn/common/io.py,
+src/sedgnn/common/runctx.py,copy,src/sedgnn/common/runctx.py,
+src/sedgnn/common/units.py,copy,src/sedgnn/common/units.py,
+src/sedgnn/data/__init__.py,copy,src/sedgnn/data/__init__.py,
+src/sedgnn/data/adapters/__init__.py,copy,src/sedgnn/data/adapters/__init__.py,
+src/sedgnn/data/adapters/base.py,copy,src/sedgnn/data/adapters/base.py,
+src/sedgnn/data/adapters/pdb_io.py,copy,src/sedgnn/data/adapters/pdb_io.py,
+src/sedgnn/data/adapters/pdbbind.py,copy,src/sedgnn/data/adapters/pdbbind.py,
+src/sedgnn/data/adapters/synthetic_adapter.py,copy,src/sedgnn/data/adapters/synthetic_adapter.py,
+src/sedgnn/data/ai3.py,copy,src/sedgnn/data/ai3.py,
+src/sedgnn/data/ai3_traj.py,copy,src/sedgnn/data/ai3_traj.py,
+src/sedgnn/data/blast_prefilter.py,copy,src/sedgnn/data/blast_prefilter.py,
+src/sedgnn/data/external.py,copy,src/sedgnn/data/external.py,
+src/sedgnn/data/join.py,copy,src/sedgnn/data/join.py,
+src/sedgnn/data/protein_clusters.py,copy,src/sedgnn/data/protein_clusters.py,
+src/sedgnn/data/registry.py,copy,src/sedgnn/data/registry.py,
+src/sedgnn/data/schema.py,copy,src/sedgnn/data/schema.py,
+src/sedgnn/data/splits.py,copy,src/sedgnn/data/splits.py,
+src/sedgnn/data/synthetic.py,copy,src/sedgnn/data/synthetic.py,
+src/sedgnn/data/targets.py,copy,src/sedgnn/data/targets.py,
+src/sedgnn/evaluation/__init__.py,copy,src/sedgnn/evaluation/__init__.py,
+src/sedgnn/evaluation/metrics.py,copy,src/sedgnn/evaluation/metrics.py,
+src/sedgnn/evaluation/pooling.py,copy,src/sedgnn/evaluation/pooling.py,
+src/sedgnn/evaluation/report.py,copy,src/sedgnn/evaluation/report.py,
+src/sedgnn/features/__init__.py,copy,src/sedgnn/features/__init__.py,
+src/sedgnn/features/dynamic_graph.py,copy,src/sedgnn/features/dynamic_graph.py,
+src/sedgnn/features/dynamic_nodes.py,copy,src/sedgnn/features/dynamic_nodes.py,
+src/sedgnn/features/dynamic_nodes_stage.py,copy,src/sedgnn/features/dynamic_nodes_stage.py,
+src/sedgnn/features/energy.py,copy,src/sedgnn/features/energy.py,
+src/sedgnn/features/frame_graphs.py,copy,src/sedgnn/features/frame_graphs.py,
+src/sedgnn/features/fusion.py,copy,src/sedgnn/features/fusion.py,
+src/sedgnn/features/geometry.py,copy,src/sedgnn/features/geometry.py,
+src/sedgnn/features/ligand.py,copy,src/sedgnn/features/ligand.py,
+src/sedgnn/features/ligand_atom_map.py,copy,src/sedgnn/features/ligand_atom_map.py,
+src/sedgnn/features/md.py,copy,src/sedgnn/features/md.py,
+src/sedgnn/features/pair_energy.py,copy,src/sedgnn/features/pair_energy.py,
+src/sedgnn/features/pipeline.py,copy,src/sedgnn/features/pipeline.py,
+src/sedgnn/features/protein.py,copy,src/sedgnn/features/protein.py,
+src/sedgnn/features/static.py,copy,src/sedgnn/features/static.py,
+src/sedgnn/models/__init__.py,copy,src/sedgnn/models/__init__.py,
+src/sedgnn/models/baselines.py,copy,src/sedgnn/models/baselines.py,
+src/sedgnn/models/frame_gnn.py,copy,src/sedgnn/models/frame_gnn.py,
+src/sedgnn/models/gnn.py,copy,src/sedgnn/models/gnn.py,
+src/sedgnn/models/privilege.py,copy,src/sedgnn/models/privilege.py,
+src/sedgnn/models/teacher.py,copy,src/sedgnn/models/teacher.py,
+src/sedgnn/serving/__init__.py,copy,src/sedgnn/serving/__init__.py,
+src/sedgnn/serving/predict_complex.py,copy,src/sedgnn/serving/predict_complex.py,
+src/sedgnn/training/__init__.py,copy,src/sedgnn/training/__init__.py,
+src/sedgnn/training/distill.py,copy,src/sedgnn/training/distill.py,
+src/sedgnn/training/gnn_trainer.py,copy,src/sedgnn/training/gnn_trainer.py,
+src/sedgnn/training/losses.py,copy,src/sedgnn/training/losses.py,
+src/sedgnn/training/tabular.py,copy,src/sedgnn/training/tabular.py,
+tests/__init__.py,copy,tests/__init__.py,
+tests/integration/__init__.py,copy,tests/integration/__init__.py,
+tests/integration/test_pipeline_end_to_end.py,copy,tests/integration/test_pipeline_end_to_end.py,
+tests/unit/__init__.py,copy,tests/unit/__init__.py,
+tests/unit/test_attach_trajectories_replicas.py,copy,tests/unit/test_attach_trajectories_replicas.py,
+tests/unit/test_aux_energy.py,copy,tests/unit/test_aux_energy.py,
+tests/unit/test_check_report_numbers.py,copy,tests/unit/test_check_report_numbers.py,
+tests/unit/test_cohort_link_concurrent.py,copy,tests/unit/test_cohort_link_concurrent.py,
+tests/unit/test_compare_replica_features.py,copy,tests/unit/test_compare_replica_features.py,
+tests/unit/test_distill_early_stop.py,copy,tests/unit/test_distill_early_stop.py,
+tests/unit/test_distill_wiring.py,copy,tests/unit/test_distill_wiring.py,
+tests/unit/test_dynamic_graph.py,copy,tests/unit/test_dynamic_graph.py,
+tests/unit/test_dynamic_nodes.py,copy,tests/unit/test_dynamic_nodes.py,
+tests/unit/test_energy_without_trajectory.py,copy,tests/unit/test_energy_without_trajectory.py,
+tests/unit/test_external_set.py,copy,tests/unit/test_external_set.py,
+tests/unit/test_frame_gnn.py,copy,tests/unit/test_frame_gnn.py,
+tests/unit/test_frame_graphs.py,copy,tests/unit/test_frame_graphs.py,
+tests/unit/test_geometry.py,copy,tests/unit/test_geometry.py,
+tests/unit/test_gnn.py,copy,tests/unit/test_gnn.py,
+tests/unit/test_grad_accum.py,copy,tests/unit/test_grad_accum.py,
+tests/unit/test_join_contract.py,copy,tests/unit/test_join_contract.py,
+tests/unit/test_ligand_atom_map.py,copy,tests/unit/test_ligand_atom_map.py,
+tests/unit/test_losses_and_metrics.py,copy,tests/unit/test_losses_and_metrics.py,
+tests/unit/test_merge_remote_seeds.py,copy,tests/unit/test_merge_remote_seeds.py,
+tests/unit/test_pair_energy.py,copy,tests/unit/test_pair_energy.py,
+tests/unit/test_phase1_scoreboard.py,copy,tests/unit/test_phase1_scoreboard.py,
+tests/unit/test_pooling_semantics.py,copy,tests/unit/test_pooling_semantics.py,
+tests/unit/test_prefilter_and_sets.py,copy,tests/unit/test_prefilter_and_sets.py,
+tests/unit/test_seed_spread.py,copy,tests/unit/test_seed_spread.py,
+tests/unit/test_serving.py,copy,tests/unit/test_serving.py,
+tests/unit/test_serving_gates.py,copy,tests/unit/test_serving_gates.py,
+tests/unit/test_splits_and_leakage.py,copy,tests/unit/test_splits_and_leakage.py,
+tests/unit/test_teacher.py,copy,tests/unit/test_teacher.py,
+tests/unit/test_time_split.py,copy,tests/unit/test_time_split.py,
+tests/unit/test_units.py,copy,tests/unit/test_units.py,
+.gitignore,exclude,,not selected for release
+CURRENT_STATUS.md,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/MISSING.txt,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/README.md,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/figures/01_데이터_확보량.png,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/figures/02_정제_전후.png,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/figures/03_pKd_분포.png,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/figures/04_Feature_그룹.png,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/figures/05_모델별_MAE_RMSE.png,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/figures/06_MD_추가효과.png,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/figures/07_에너지_추가효과.png,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/figures/08_실제값_예측값.png,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/figures/09_Feature_중요도.png,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/figures/10_학습곡선.png,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/figures/11_GNN_예측붕괴.png,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/figures/12_유사도_성능관계.png,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/01_데이터_확보량.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/02_정제_전후.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/03_pKd_분포.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/04_Feature_그룹.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/05_모델별_MAE_RMSE.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/06_MD_추가효과.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/07_에너지_추가효과.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/08_실제값_예측값.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/09_Feature_중요도.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/10_학습곡선.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/11_GNN_예측붕괴.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/12_유사도_성능관계.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/feature_example_blocks.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/feature_example_meta.json,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PORTFOLIO_ASSETS/tables/feature_example_values.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PPT_SOURCE.md,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PROGRESS.md,exclude,,dataset / cache / internal log / rebuilt elsewhere
+PUBLIC_RELEASE_CHECKLIST.md,exclude,,dataset / cache / internal log / rebuilt elsewhere
+README.md,exclude,,dataset / cache / internal log / rebuilt elsewhere
+SED-GNN_PORTFOLIO_COMPLETE.zip,exclude,,binary/bulk format (.zip)
+artifacts/audit/20261129_distill/distill_predictions.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_final_audit/ligand_tanimoto_nearest.csv.gz,exclude,,binary/bulk format (.gz)
+artifacts/audit/20261130_final_audit/protein_cross_fold_criterion_pkd_used.csv,exclude,,"enumerates 1330 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/audit/20261130_final_audit/protein_cross_fold_criterion_split_all.csv.gz,exclude,,binary/bulk format (.gz)
+artifacts/audit/20261130_gnn/3seed/distill_predictions.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_gnn/attention/distill_predictions.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_gnn/gpu_jobs.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261130_gnn/live_backup_1seed_mean/distill_predictions.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase1/max_identity.csv,exclude,,"enumerates 255 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/audit/20261130_phase1/max_identity_query_test.csv,exclude,,"enumerates 1359 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/audit/20261130_phase1/max_identity_query_train.csv,exclude,,"enumerates 359 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/audit/20261130_phase1/violations.csv,exclude,,"enumerates 287 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/audit/20261130_phase1/violations_query_test.csv,exclude,,"enumerates 2210 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/audit/20261130_phase1/violations_query_train.csv,exclude,,"enumerates 1328 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f1_fix1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f1_pilot.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f1_remote.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f1_remote_s0.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f1_remote_s1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f1_remote_s2.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f6.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f6_fix1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f6_pilot.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f6_remote.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f6_remote_s0.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f6_remote_s1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_frame_f6_remote_s2.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_md_summary.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_md_summary_fix1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_md_summary_pilot.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_md_summary_remote.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_md_summary_remote_s0.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_md_summary_remote_s1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_md_summary_remote_s2.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_static_crystal.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_static_crystal_b32.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_static_crystal_fix1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_static_crystal_pilot.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_static_crystal_remote.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_static_crystal_remote_s0.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_static_crystal_remote_s1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase2/gnn_predictions__p2_static_crystal_remote_s2.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_no_extra.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_no_extra_remote.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_no_extra_remote_s0.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_no_extra_remote_s1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_no_extra_remote_s2.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_off.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_off_remote.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_off_remote_s0.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_off_remote_s1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_off_remote_s2.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_on.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_on_remote.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_on_remote_s0.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_on_remote_s1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_on_remote_s2.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_shuffled.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_shuffled_remote.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_shuffled_remote_s0.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_shuffled_remote_s1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_aux_shuffled_remote_s2.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_sweep_lam0.03.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_sweep_lam0.1.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_sweep_lam0.3.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_phase3/gnn_predictions__p3_sweep_lam1.0.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261130_replicas/attach3.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261130_replicas/copy.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261130_replicas/featurize_r3.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261130_replicas/train_r3.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261130_tuning/tune.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261130_tuning/tuned_predictions.parquet,exclude,,binary/bulk format (.parquet)
+artifacts/audit/20261201_diagnose/batch.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_diagnose/diagnose.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_diagnose/stepctl.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_finalize/assets.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_finalize/cross_machine.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_finalize/gate.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_finalize/items45.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_finalize/merge_remote_seeds.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_finalize/portfolio_zip.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_finalize/public_label_scan.csv,exclude,,dataset / cache / internal log / rebuilt elsewhere
+artifacts/audit/20261201_finalize/public_release.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_finalize/score_ladder.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_finalize/score_phase2.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_finalize/score_phase3.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_finalize/score_teachers.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_finalize/scoreboard.log,exclude,,binary/bulk format (.log)
+artifacts/audit/20261201_serving/pocket_cut_cost.csv,exclude,,"enumerates 25 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/audit/20261201_strict/labels_ligand.npy,exclude,,"one cluster id per PDBbind entry (4,072), aligned to the excluded systems.csv; stale copy from an earlier build removed"
+artifacts/audit/20261201_strict/labels_protein.npy,exclude,,"one cluster id per PDBbind entry (4,072), aligned to the excluded systems.csv; stale copy from an earlier build removed"
+artifacts/audit/20261201_strict/labels_protein_or_ligand.npy,exclude,,"one cluster id per PDBbind entry (4,072), aligned to the excluded systems.csv; stale copy from an earlier build removed"
+artifacts/audit/20261201_strict/protein_edges.csv.gz,exclude,,binary/bulk format (.gz)
+artifacts/audit/20261201_strict/systems.csv,exclude,,"enumerates 4072 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/quarantine/20261201_remote_attempt1/README.md,exclude,,dataset / cache / internal log / rebuilt elsewhere
+artifacts/quarantine/20261201_remote_attempt1/models/pdbbind_all_remote/cold_protein/gnn_train_summary__static_gnn_f025.json,exclude,,dataset / cache / internal log / rebuilt elsewhere
+artifacts/splits/pdbbind_500__cold_ligand.json,exclude,,"enumerates 500 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_500__cold_protein.json,exclude,,"enumerates 500 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_500__random_grouped.json,exclude,,"enumerates 500 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_500__split_report.json,exclude,,not selected for release
+artifacts/splits/pdbbind_500_registry_stats.json,exclude,,not selected for release
+artifacts/splits/pdbbind_all__cold_ligand.json,exclude,,"enumerates 18308 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_all__cold_protein.json,exclude,,"enumerates 18308 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/splits/pdbbind_all__random_grouped.json,exclude,,"enumerates 18308 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_all__size411_random.json,exclude,,"enumerates 4250 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_all__size411_random_s1.json,exclude,,"enumerates 4250 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_all__size411_random_s2.json,exclude,,"enumerates 4250 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_all__split_report.json,exclude,,"enumerates 285 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/splits/pdbbind_all__strict_eval.json,exclude,,"enumerates 4250 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/splits/pdbbind_all__time2014.json,exclude,,"enumerates 18308 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/splits/pdbbind_all__valclean.json,exclude,,"enumerates 13389 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence; stale copy from an earlier build removed"
+artifacts/splits/pdbbind_all_alignment_cache.json,exclude,,not selected for release
+artifacts/splits/pdbbind_full__cold_both.json,exclude,,"enumerates 5000 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_full__cold_ligand.json,exclude,,"enumerates 5000 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_full__cold_protein.json,exclude,,"enumerates 5000 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_full__random_grouped.json,exclude,,"enumerates 5000 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_full__split_report.json,exclude,,"enumerates 250 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_full_alignment_cache.json,exclude,,not selected for release
+artifacts/splits/pdbbind_full_registry_stats.json,exclude,,not selected for release
+artifacts/splits/pdbbind_pilot50__cold_ligand.json,exclude,,"enumerates 50 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_pilot50__cold_protein.json,exclude,,"enumerates 50 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_pilot50__random_grouped.json,exclude,,"enumerates 50 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/pdbbind_pilot50__split_report.json,exclude,,not selected for release
+artifacts/splits/pdbbind_pilot50_registry_stats.json,exclude,,not selected for release
+artifacts/splits/run_manifest_split.json,exclude,,"enumerates 285 PDBbind entries (limit 20); derived data, internal use only under the PDBbind+ licence"
+artifacts/splits/synthetic_v1__cold_ligand.json,exclude,,not selected for release
+artifacts/splits/synthetic_v1__cold_protein.json,exclude,,not selected for release
+artifacts/splits/synthetic_v1__random_grouped.json,exclude,,not selected for release
+artifacts/splits/synthetic_v1__split_report.json,exclude,,not selected for release
+artifacts/splits/synthetic_v1_registry_stats.json,exclude,,not selected for release
+scripts/build_portfolio_review.py,exclude,,packages internal review bundles (not part of the method)
+scripts/build_public_release.py,exclude,,superseded by tools/make_public_release.py in this repo
+scripts/build_status_review.py,exclude,,packages internal review bundles (not part of the method)
+scripts/finalize.py,exclude,,orchestrates rented-GPU retrieval; hardcodes machine-local paths
+scripts/remote/.pods.json,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/remote/.state.json,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/remote/PROVISION.md,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/remote/autosave.py,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/remote/build_payload.sh,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/remote/failover.py,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/remote/fleet.py,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/remote/go.sh,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/remote/rp.py,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/remote/run_remote_parallel.sh,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/remote/run_remote_queue.sh,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/remote/setup_remote.sh,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/remote/watch.sh,exclude,,dataset / cache / internal log / rebuilt elsewhere
+scripts/status_dashboard.py,exclude,,writes the private progress dashboard

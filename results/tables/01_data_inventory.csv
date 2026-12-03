@@ -1,0 +1,8 @@
+item,count,note
+PDBbind v2020 index records,19443,PDBbind v2020 general index
+Systems after curation,18308,"1,135 excluded"
+pKd labels,7066,not pooled with pKi / pIC50
+MD trajectory files,7741,"AI3/PLAS V2, 3 replicas"
+Complexes with MD,2581,systems a trajectory was attached to
+Complexes with computed energy,7278,AI3 MM-PBSA
+Frame graphs,15480,"2,580 complexes x 6 frames"

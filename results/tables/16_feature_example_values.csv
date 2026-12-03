@@ -1,0 +1,18 @@
+block,column,value
+static interface geometry,st_n_contacts_4.0,76.0
+static interface geometry,st_min_interface_distance,2.67919745446281
+static interface geometry,st_buried_sasa,627.4463164581653
+static interface geometry,st_n_hbonds,1.0
+ligand descriptors,lig_n_heavy_atoms,36.0
+ligand descriptors,lig_logp,2.47917
+MD summary,md_n_replicas,3.0
+MD summary,md_ligand_pose_rmsd_mean,1.8461754891227504
+MD summary,md_n_contacts_4.5_mean,212.1
+MD summary,md_n_hbonds_mean,3.641666666666667
+computed energy,en_e_vdw_mean,-46.73163999999999
+computed energy,en_e_elec_mean,-37.050825
+computed energy,en_g_polar_mean,33.716445
+computed energy,en_total_score_mean,-54.49346499999999
+fusion / cross-block,fus_n_matched_frames,40.0
+fusion / cross-block,fus_n_matched_frames__between_replica_std,0.0
+fusion / cross-block,fus_pearson_ligand_pose_rmsd__total_score,0.059697006503507

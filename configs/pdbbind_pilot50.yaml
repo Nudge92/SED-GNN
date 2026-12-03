@@ -1,0 +1,34 @@
+# 1단계 실데이터 파일럿: PDBbind refined set 50개 복합체.
+# 사용자가 이미 로컬에 보유한 사본을 읽는다. 다운로드 0 GB.
+# 경로는 환경변수로 주입한다:
+#   export SEDGNN_PDBBIND_ROOT=/path/to/PDBbind_v2020_refined
+#   export SEDGNN_PDBBIND_INDEX=/path/to/index/INDEX_refined_data.2020
+extends: base.yaml
+
+dataset:
+  name: pdbbind_pilot50
+  source: pdbbind
+  root: ${env:SEDGNN_PDBBIND_ROOT}
+  limit: 50
+  inspect_limit: 3
+  adapter_args:
+    root: ${env:SEDGNN_PDBBIND_ROOT}
+    index_file: ${env:SEDGNN_PDBBIND_INDEX}
+    set_name: refined-set
+    source_version: v2020
+
+paths:
+  processed: data/processed/pdbbind_pilot50
+  features: artifacts/features/pdbbind_pilot50
+  models: artifacts/models/pdbbind_pilot50
+  reports: artifacts/reports/pdbbind_pilot50
+
+split:
+  scheme: cold_protein
+  schemes: [random_grouped, cold_protein, cold_ligand]
+  fractions: {train: 0.6, val: 0.2, test: 0.2}
+  max_largest_group_fraction: 0.60
+
+train:
+  seeds: [0, 1, 2]
+  n_bootstrap: 500

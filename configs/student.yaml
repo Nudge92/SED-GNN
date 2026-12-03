@@ -1,0 +1,20 @@
+# Static student 설정 (후속 단계). 학생은 정적 포켓/리간드만 본다.
+extends: base.yaml
+
+dataset:
+  name: synthetic_v1
+  source: synthetic_fixture
+  root: data/fixtures/synthetic_v1
+
+model:
+  kind: static_student
+  status: not_implemented_yet
+  forbidden_inputs:               # 학생이 절대 받을 수 없는 특권 정보
+    - md_derived_pocket_selection
+    - energy_features
+    - contact_occupancy
+    - any target-derived feature
+  planned:
+    teacher: frozen, out-of-fold predictions on labelled training systems
+    loss: observed affinity Huber + teacher prediction distillation
+    control: same-architecture non-distilled baseline

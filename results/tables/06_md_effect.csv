@@ -1,0 +1,3 @@
+comparison,fold,baseline_model,baseline_mae,augmented_model,augmented_mae,delta_mae,baseline_seed_spread,augmented_seed_spread
+static+ligand -> +MD summary,test,static_ligand,1.095239448436524,static_ligand_md,1.0883798137291465,-0.0068596347073774,0.017411281272869,0.0139475798812833
+static+ligand -> +MD summary,external_test,static_ligand,1.2366472317330333,static_ligand_md,1.2456468722667091,0.0089996405336758,0.0357093546962523,0.0387158668992881

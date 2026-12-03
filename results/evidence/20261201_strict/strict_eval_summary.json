@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "train": 411,
+    "val": 798,
+    "test": 757,
+    "discarded": 1999,
+    "external_test": 285
+  },
+  "rows": [
+    {
+      "기준": "단백질만",
+      "train_원래": 2410,
+      "덜어낸_train": 1598,
+      "train_남음": 812,
+      "남은_비율": 33.7
+    },
+    {
+      "기준": "리간드만",
+      "train_원래": 2410,
+      "덜어낸_train": 1418,
+      "train_남음": 992,
+      "남은_비율": 41.2
+    },
+    {
+      "기준": "단백질 ∪ 리간드",
+      "train_원래": 2410,
+      "덜어낸_train": 1999,
+      "train_남음": 411,
+      "남은_비율": 17.1
+    }
+  ],
+  "manifest": "artifacts/splits/pdbbind_all__strict_eval.json"
+}

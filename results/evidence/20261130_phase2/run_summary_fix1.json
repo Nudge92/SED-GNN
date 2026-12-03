@@ -1,0 +1,30 @@
+{
+  "accum_steps": 8,
+  "batch_size_complexes": 4,
+  "cohort_systems": 2580,
+  "effective_batch_complexes": 32,
+  "epochs": 150,
+  "frames_on_disk": 6,
+  "free_vram_before_mib": 7265,
+  "max_nodes_per_batch": 20000,
+  "patience": 40,
+  "runs": [
+    {
+      "device": "cuda",
+      "frames": 6,
+      "model": "p2_frame_f6_fix1",
+      "n_external": 44,
+      "n_parameters": 500998,
+      "n_test": 159,
+      "n_train": 587,
+      "n_val": 190,
+      "peak_vram_mib": 3531.0,
+      "seconds": 4868.0,
+      "variant": "C6"
+    }
+  ],
+  "seeds": [
+    0
+  ],
+  "total_vram_mib": 8188
+}

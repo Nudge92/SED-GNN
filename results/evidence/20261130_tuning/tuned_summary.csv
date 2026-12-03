@@ -1,0 +1,13 @@
+model,fold,n,mae
+tuned_static,external_test,107,1.2176365750674636
+tuned_static,test,757,1.0772842022847409
+tuned_static,val,796,1.1049819805366652
+tuned_static_energy,external_test,107,1.2176365750674636
+tuned_static_energy,test,757,1.0772842022847409
+tuned_static_energy,val,796,1.1049819805366652
+tuned_static_md,external_test,107,1.2176365750674636
+tuned_static_md,test,757,1.0772842022847409
+tuned_static_md,val,796,1.1049819805366652
+tuned_static_md_energy,external_test,107,1.2353603398150728
+tuned_static_md_energy,test,757,1.08891122027129
+tuned_static_md_energy,val,796,1.10609149823685

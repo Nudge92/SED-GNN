@@ -1,0 +1,8 @@
+block,n_columns,n_present,n_missing,missing_rate
+static interface geometry,24,24,0,0.0
+ligand descriptors,12,12,0,0.0
+protein composition,25,25,0,0.0
+MD summary,212,212,0,0.0
+computed energy,152,152,0,0.0
+fusion / cross-block,18,18,0,0.0
+meta and availability flags,12,10,2,16.7

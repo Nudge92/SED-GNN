@@ -1,0 +1,17 @@
+모델,fold,n,MAE
+static_ligand(표형·같은 시스템),external_test,51,1.1745047660920227
+full_tabular(표형·같은 시스템),external_test,51,1.208741195745429
+static_ligand_energy(표형·같은 시스템),external_test,51,1.2342390677294723
+train_median(코호트),external_test,51,1.5798479791396238
+p3_aux_no_extra(GNN),external_test,51,1.6052523147482516
+p3_aux_off(GNN),external_test,51,1.6070905500423696
+p3_aux_on(GNN),external_test,51,1.6173392426226072
+p3_aux_shuffled(GNN),external_test,51,1.6181562360866597
+full_tabular(표형·같은 시스템),test,179,1.1964023471872451
+static_ligand_energy(표형·같은 시스템),test,179,1.2145182989327987
+static_ligand(표형·같은 시스템),test,179,1.2249494285025644
+p3_aux_no_extra(GNN),test,179,1.380320400589443
+p3_aux_off(GNN),test,179,1.3805531752635583
+p3_aux_on(GNN),test,179,1.390929850173163
+p3_aux_shuffled(GNN),test,179,1.3917445615325672
+train_median(코호트),test,179,1.400796811443143

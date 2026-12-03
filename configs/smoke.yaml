@@ -1,0 +1,32 @@
+# 합성 fixture로 파이프라인 전체를 CPU에서 끝까지 돌리는 설정.
+# 여기서 나오는 수치는 전부 배관 점검용이며 과학적 근거가 아니다.
+extends: base.yaml
+
+dataset:
+  name: synthetic_v1
+  source: synthetic_fixture
+  root: data/fixtures/synthetic_v1
+  limit: null
+  inspect_limit: 3
+
+fixture:
+  n_systems: 48
+  n_replicas: 2
+  n_frames: 12
+  n_pocket_residues: 10
+
+paths:
+  processed: data/processed/synthetic_v1
+  features: artifacts/features/synthetic_v1
+  models: artifacts/models/synthetic_v1
+  reports: artifacts/reports/synthetic_v1
+
+split:
+  scheme: random_grouped
+  schemes: [random_grouped, cold_protein, cold_ligand, cold_both]
+  fractions: {train: 0.6, val: 0.2, test: 0.2}
+  max_largest_group_fraction: 0.95   # 24개 fixture는 군집이 크다; 배관 점검 목적
+
+train:
+  seeds: [0, 1]
+  n_bootstrap: 300

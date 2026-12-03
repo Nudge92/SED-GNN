@@ -1,0 +1,16 @@
+# 복제본 3개 피처 저장소(`pdbbind_all_r3`)로 돌린 같은 실험.
+#
+# 왜 별도 설정인가.
+#   `featurize` 는 MD 보유 시스템의 그래프 NPZ 를 덮어쓴다. 복제본 1개 판본의
+#   산출물을 보존하면서 복제본 3개를 재featurize 하려면 **다른 디렉터리**에 써야
+#   한다(§12.11). 그래서 피처·모델·보고서 경로만 갈아타고 나머지는 그대로다.
+#
+# ★ `dataset.name` 은 **바꾸지 않는다**. 분할 파일과 registry 가
+#   `pdbbind_all_*` 이름으로 저장돼 있고, 두 회차는 **같은 분할**을 써야 비교가
+#   성립한다. 이름을 바꾸면 registry 를 못 찾아 평가가 조용히 열화된다.
+extends: pdbbind_all.yaml
+
+paths:
+  features: artifacts/features/pdbbind_all_r3
+  models: artifacts/models/pdbbind_all_r3
+  reports: artifacts/reports/pdbbind_all_r3

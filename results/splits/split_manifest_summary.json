@@ -1,0 +1,132 @@
+{
+  "note": "Split membership is not published: it is data derived from PDBbind, and the PDBbind+ licence limits derived data to internal use. Regenerate it with `python -m sedgnn split` against your own copy and compare split_hash.",
+  "schemes": {
+    "cold_protein": {
+      "split_hash": "66b97d606622666f5b1dd054f2f11a1a5d64b131709c5672d6e35ed670f6bd23",
+      "counts": {
+        "discarded": 9139,
+        "external_test": 285,
+        "test": 1333,
+        "train": 6219,
+        "val": 1332
+      },
+      "achieved_fractions": {
+        "test": 0.15004502476362,
+        "train": 0.70002251238181,
+        "val": 0.14993246285457001
+      },
+      "group_report": {
+        "largest_group": 137,
+        "largest_group_fraction": 0.015420981539846916,
+        "n_groups": 1473,
+        "top5_sizes": [
+          137,
+          99,
+          93,
+          87,
+          85
+        ]
+      },
+      "seed": 0
+    },
+    "time2014": {
+      "split_hash": "ab77cf3e5e496d414562494f9d8950a054edd4a50a6c6ec46f2554809524c551",
+      "counts": {
+        "train": 9346,
+        "val": 1714,
+        "test": 914,
+        "discarded": 6049,
+        "external_test": 285
+      },
+      "achieved_fractions": null,
+      "group_report": null,
+      "seed": 0
+    },
+    "valclean": {
+      "split_hash": "4821b0e62a3227b8d59c0a358903c55186d04c35ce71964e4cedeed14b1a0c80",
+      "counts": {
+        "train": 2410,
+        "val": 701,
+        "test": 757,
+        "discarded": 9236,
+        "external_test": 285
+      },
+      "achieved_fractions": null,
+      "group_report": null,
+      "seed": null
+    },
+    "strict_eval": {
+      "split_hash": "acfd9a9f088710a75b31fc137408847c7a77adb9856c33b19cc7fc6b8dc3a67d",
+      "counts": {
+        "train": 411,
+        "val": 798,
+        "test": 757,
+        "discarded": 1999,
+        "external_test": 285
+      },
+      "achieved_fractions": null,
+      "group_report": null,
+      "seed": null
+    }
+  },
+  "schemes_considered": {
+    "cold_both": {
+      "reason": "cold_both split refused: the largest protein/ligand connected component holds 84.6% of systems (> 60%). A whole-group assignment cannot produce the requested fractions, and relaxing the grouping would leak.",
+      "status": "infeasible"
+    },
+    "cold_ligand": {
+      "achieved_fractions": {
+        "test": 0.15004502476362,
+        "train": 0.70002251238181,
+        "val": 0.14993246285457001
+      },
+      "counts": {
+        "discarded": 9139,
+        "external_test": 285,
+        "test": 1333,
+        "train": 6219,
+        "val": 1332
+      },
+      "split_hash": "ddc528b88fd71112771198562470895b22091a7c0299b23cc4a82a3d45036182",
+      "status": "ok"
+    },
+    "cold_protein": {
+      "achieved_fractions": {
+        "test": 0.15004502476362,
+        "train": 0.70002251238181,
+        "val": 0.14993246285457001
+      },
+      "counts": {
+        "discarded": 9139,
+        "external_test": 285,
+        "test": 1333,
+        "train": 6219,
+        "val": 1332
+      },
+      "split_hash": "66b97d606622666f5b1dd054f2f11a1a5d64b131709c5672d6e35ed670f6bd23",
+      "status": "ok"
+    },
+    "external_set": {
+      "configured": true,
+      "n_external_requested": 285,
+      "n_matched_systems": 285,
+      "name": "CASF-2016-core"
+    },
+    "random_grouped": {
+      "achieved_fractions": {
+        "test": 0.15004502476362,
+        "train": 0.70002251238181,
+        "val": 0.14993246285457001
+      },
+      "counts": {
+        "discarded": 9139,
+        "external_test": 285,
+        "test": 1333,
+        "train": 6219,
+        "val": 1332
+      },
+      "split_hash": "33a8a8b9ace0154362820fcc58cb87ea7ddcea0b8cf351de0b48a108c9b46d56",
+      "status": "ok"
+    }
+  }
+}

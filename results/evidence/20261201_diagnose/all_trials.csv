@@ -1,0 +1,12 @@
+label,n_systems,batch_size,epochs,n_steps_total,final_mae,final_pred_sd_over_label_sd,memorised,pool,source
+기본설정(rank 0.1 · lr 1e-3 · dropout 0.1),20,4,300,,1.7707226171796775,0.0648476349989966,False,mean,overfit_trials.csv
+순위손실 끔(rank 0),20,4,300,,1.7753687753980614,0.0561546177820015,False,mean,overfit_trials.csv
+dropout 0 · 순위손실 끔,20,4,300,,1.7554683965755742,0.0203990095954057,False,mean,overfit_trials.csv
+lr 1e-2 · dropout 0 · 순위손실 끔,20,4,300,,1.7646879581563866,9.53492259616131e-07,False,mean,overfit_trials.csv
+배치 전체(20) · dropout 0 · 순위손실 끔,20,20,300,,0.4044939506030851,0.8924977214195757,True,mean,overfit_trials.csv
+★합 풀링(sum) · dropout 0 · 순위손실 끔,20,4,300,,2.332814515443842,0.3558246372807725,False,sum,overfit_trials.csv
+★합 풀링 + lr 1e-2,20,4,300,,1.7637022537304206,8.98849928973107e-06,False,sum,overfit_trials.csv
+50개 · dropout 0 · 순위손실 끔,50,4,300,,1.2931276293923093,0.2999943519074398,False,mean,overfit_trials.csv
+n=20 배치=4 epoch=1500,20,4,1500,7500.0,0.5911152350935668,0.665949413680669,False,mean,step_control.csv
+n=50 배치=4 epoch=1875,50,4,1875,24375.0,0.3658962948909696,0.9783351989204584,True,mean,step_control.csv
+n=50 배치=32 epoch=300,50,32,300,600.0,0.083758698066318,1.0100850625502429,True,mean,step_control.csv

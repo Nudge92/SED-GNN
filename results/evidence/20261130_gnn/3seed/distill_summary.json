@@ -1,0 +1,345 @@
+{
+  "device": "cuda",
+  "distill_weight": 1.0,
+  "dynamic_node_dir": "<LOCAL>/Project/sedgnn/artifacts/features/pdbbind_all/dynamic_nodes",
+  "endpoint": "pKd",
+  "evidence_status": "real experimental targets",
+  "fold_sizes": {
+    "external_test": 107,
+    "test": 757,
+    "train": 2410,
+    "val": 796
+  },
+  "inner_folds": 3,
+  "is_synthetic": false,
+  "models": [
+    "student_control__teacher_sed",
+    "student_distilled__teacher_sed",
+    "teacher_dynamic",
+    "teacher_sed",
+    "teacher_sed_SHUFFLED",
+    "teacher_static"
+  ],
+  "n_global_features": 0,
+  "notes": [
+    "teacher_static vs teacher_dynamic \uc774 \ub3d9\uc801 \ube14\ub85d\uc758 \ud6a8\uacfc\ub97c \ubd84\ub9ac\ud55c\ub2e4. \uad6c\uc870\u00b7\uae4a\uc774\u00b7\ud3ed\u00b7\uc2dc\ub4dc\uac00 \uac19\uace0 \uc785\ub825\ub9cc \ub2e4\ub974\ub2e4.",
+    "teacher_sed_SHUFFLED \ub294 \uc74c\uc131 \ub300\uc870\ub2e4. \ub3d9\uc801 \ube14\ub85d\uc740 \uc2dc\uc2a4\ud15c \uc790\uc2e0\uc758 \ub9ac\uac04\ub4dc \ub178\ub4dc\ub07c\ub9ac \uc11e\uace0, \uc5d0\ub108\uc9c0\ub294 train \uc2dc\uc2a4\ud15c\ub07c\ub9ac \uc11e\ub294\ub2e4. \uc154\ud50c \ud6c4\uc5d0\ub3c4 \uc774\ub4dd\uc774 \ub0a8\uc73c\uba74 \uadf8 \uc774\ub4dd\uc740 MD/\uc5d0\ub108\uc9c0\uc5d0\uc11c \uc628 \uac83\uc774 \uc544\ub2c8\ub2e4.",
+    "\ub3d9\uc801 \ube14\ub85d\uc740 \ub9ac\uac04\ub4dc \uc6d0\uc790\uc5d0\ub9cc \ubd99\ub294\ub2e4. \ub2e8\ubc31\uc9c8 \uc6d0\uc790\ub294 \ub450 \uacc4\uc758 \uc0c9\uc778\uc774 \ub2ec\ub77c \uc774\uc744 \uc218 \uc5c6\ub2e4(\uc2e4\uce21: \uc0c9\uc778 join \uc774 \uc5d0\uc9c0 11,057\uac1c \uc911 0\uac1c \ub9e4\uce6d).",
+    "\ud559\uc0dd\uc740 \uc815\uc801 store \ub85c \ub3cc\ub9b0\ub2e4. \uad50\uc0ac\uc640 \uac19\uc740 store \ub97c \uc4f0\uba74 \ud559\uc0dd\uc774 \ub3d9\uc801 \ube14\ub85d\uc744 \uc785\ub825\uc73c\ub85c \ubc1b\uc544 \uc99d\ub958\uc758 \uc804\uc81c\uac00 \uae68\uc9c4\ub2e4.",
+    "student_distilled vs student_control \ub9cc\uc774 \uc99d\ub958 \ud6a8\uacfc\ub97c \ubd84\ub9ac\ud55c\ub2e4: \uad6c\uc870\u00b7\uc2dc\ub4dc\u00b7\ub370\uc774\ud130\uac00 \uac19\ub2e4.",
+    "\uc99d\ub958\uc5d0 \uc4f0\uc778 \uad50\uc0ac \uc608\uce21\uc740 \ub2e8\ubc31\uc9c8 \uad70\uc9d1\uc5d0 \ub300\ud574 out-of-fold \ub2e4."
+  ],
+  "report": {
+    "inner_folds": [
+      {
+        "fold": 0,
+        "groups_disjoint": true,
+        "n_fit": 1606,
+        "n_held_out": 804,
+        "n_predicted": 804,
+        "seed": 0,
+        "variant": "teacher_sed"
+      },
+      {
+        "fold": 1,
+        "groups_disjoint": true,
+        "n_fit": 1607,
+        "n_held_out": 803,
+        "n_predicted": 803,
+        "seed": 0,
+        "variant": "teacher_sed"
+      },
+      {
+        "fold": 2,
+        "groups_disjoint": true,
+        "n_fit": 1607,
+        "n_held_out": 803,
+        "n_predicted": 803,
+        "seed": 0,
+        "variant": "teacher_sed"
+      },
+      {
+        "fold": 0,
+        "groups_disjoint": true,
+        "n_fit": 1606,
+        "n_held_out": 804,
+        "n_predicted": 804,
+        "seed": 1,
+        "variant": "teacher_sed"
+      },
+      {
+        "fold": 1,
+        "groups_disjoint": true,
+        "n_fit": 1607,
+        "n_held_out": 803,
+        "n_predicted": 803,
+        "seed": 1,
+        "variant": "teacher_sed"
+      },
+      {
+        "fold": 2,
+        "groups_disjoint": true,
+        "n_fit": 1607,
+        "n_held_out": 803,
+        "n_predicted": 803,
+        "seed": 1,
+        "variant": "teacher_sed"
+      },
+      {
+        "fold": 0,
+        "groups_disjoint": true,
+        "n_fit": 1606,
+        "n_held_out": 804,
+        "n_predicted": 804,
+        "seed": 2,
+        "variant": "teacher_sed"
+      },
+      {
+        "fold": 1,
+        "groups_disjoint": true,
+        "n_fit": 1607,
+        "n_held_out": 803,
+        "n_predicted": 803,
+        "seed": 2,
+        "variant": "teacher_sed"
+      },
+      {
+        "fold": 2,
+        "groups_disjoint": true,
+        "n_fit": 1607,
+        "n_held_out": 803,
+        "n_predicted": 803,
+        "seed": 2,
+        "variant": "teacher_sed"
+      }
+    ],
+    "variants": [
+      {
+        "dynamic": false,
+        "energy": false,
+        "energy_columns": [],
+        "graph_store_stats": {
+          "missing_file": 0,
+          "node_count_mismatch": 0,
+          "with_dynamic": 0
+        },
+        "n_energy_features": 0,
+        "n_node_features": 46,
+        "n_node_features_static": 46,
+        "name": "teacher_static",
+        "seeds": [
+          {
+            "seed": 0,
+            "teacher_parameters": 510853
+          },
+          {
+            "seed": 1,
+            "teacher_parameters": 510853
+          },
+          {
+            "seed": 2,
+            "teacher_parameters": 510853
+          }
+        ],
+        "shuffle": false,
+        "status": "ok",
+        "students": false
+      },
+      {
+        "dynamic": true,
+        "energy": false,
+        "energy_columns": [],
+        "graph_store_stats": {
+          "missing_file": 3090,
+          "node_count_mismatch": 0,
+          "with_dynamic": 980
+        },
+        "n_energy_features": 0,
+        "n_node_features": 61,
+        "n_node_features_static": 46,
+        "name": "teacher_dynamic",
+        "seeds": [
+          {
+            "seed": 0,
+            "teacher_parameters": 514693
+          },
+          {
+            "seed": 1,
+            "teacher_parameters": 514693
+          },
+          {
+            "seed": 2,
+            "teacher_parameters": 514693
+          }
+        ],
+        "shuffle": false,
+        "status": "ok",
+        "students": false
+      },
+      {
+        "dynamic": true,
+        "energy": true,
+        "energy_columns": [
+          "en_e_vdw_mean",
+          "en_e_vdw_std",
+          "en_e_vdw_q10",
+          "en_e_vdw_q90",
+          "en_e_elec_mean",
+          "en_e_elec_std",
+          "en_e_elec_q10",
+          "en_e_elec_q90",
+          "en_g_polar_mean",
+          "en_g_polar_std",
+          "en_g_polar_q10",
+          "en_g_polar_q90",
+          "en_g_nonpolar_mean",
+          "en_g_nonpolar_std",
+          "en_g_nonpolar_q10",
+          "en_g_nonpolar_q90",
+          "en_net_polar_mean",
+          "en_net_polar_std",
+          "en_net_polar_q10",
+          "en_net_polar_q90",
+          "en_net_nonpolar_mean",
+          "en_net_nonpolar_std",
+          "en_net_nonpolar_q10",
+          "en_net_nonpolar_q90",
+          "en_total_score_mean",
+          "en_total_score_std",
+          "en_total_score_q10",
+          "en_total_score_q90",
+          "en_e_vdw_per_heavy_atom",
+          "en_e_elec_per_heavy_atom",
+          "en_g_polar_per_heavy_atom",
+          "en_g_nonpolar_per_heavy_atom",
+          "en_total_score_per_heavy_atom",
+          "en_n_replicas"
+        ],
+        "graph_store_stats": {
+          "missing_file": 3090,
+          "node_count_mismatch": 0,
+          "with_dynamic": 980
+        },
+        "n_energy_features": 34,
+        "n_node_features": 61,
+        "n_node_features_static": 46,
+        "name": "teacher_sed",
+        "seeds": [
+          {
+            "n_oof_teacher_predictions": 2410,
+            "seed": 0,
+            "student_control__teacher_sed": {
+              "final_loss": 0.8460041570820307
+            },
+            "student_distilled__teacher_sed": {
+              "final_loss": 0.9553411210838118
+            },
+            "teacher_parameters": 556421
+          },
+          {
+            "n_oof_teacher_predictions": 2410,
+            "seed": 1,
+            "student_control__teacher_sed": {
+              "final_loss": 0.825591180669634
+            },
+            "student_distilled__teacher_sed": {
+              "final_loss": 1.064645796229965
+            },
+            "teacher_parameters": 556421
+          },
+          {
+            "n_oof_teacher_predictions": 2410,
+            "seed": 2,
+            "student_control__teacher_sed": {
+              "final_loss": 0.8376489401255783
+            },
+            "student_distilled__teacher_sed": {
+              "final_loss": 1.0202985003982719
+            },
+            "teacher_parameters": 556421
+          }
+        ],
+        "shuffle": false,
+        "status": "ok",
+        "students": true
+      },
+      {
+        "dynamic": true,
+        "energy": true,
+        "energy_columns": [
+          "en_e_vdw_mean",
+          "en_e_vdw_std",
+          "en_e_vdw_q10",
+          "en_e_vdw_q90",
+          "en_e_elec_mean",
+          "en_e_elec_std",
+          "en_e_elec_q10",
+          "en_e_elec_q90",
+          "en_g_polar_mean",
+          "en_g_polar_std",
+          "en_g_polar_q10",
+          "en_g_polar_q90",
+          "en_g_nonpolar_mean",
+          "en_g_nonpolar_std",
+          "en_g_nonpolar_q10",
+          "en_g_nonpolar_q90",
+          "en_net_polar_mean",
+          "en_net_polar_std",
+          "en_net_polar_q10",
+          "en_net_polar_q90",
+          "en_net_nonpolar_mean",
+          "en_net_nonpolar_std",
+          "en_net_nonpolar_q10",
+          "en_net_nonpolar_q90",
+          "en_total_score_mean",
+          "en_total_score_std",
+          "en_total_score_q10",
+          "en_total_score_q90",
+          "en_e_vdw_per_heavy_atom",
+          "en_e_elec_per_heavy_atom",
+          "en_g_polar_per_heavy_atom",
+          "en_g_nonpolar_per_heavy_atom",
+          "en_total_score_per_heavy_atom",
+          "en_n_replicas"
+        ],
+        "graph_store_stats": {
+          "missing_file": 3090,
+          "node_count_mismatch": 0,
+          "with_dynamic": 980
+        },
+        "n_energy_features": 34,
+        "n_node_features": 61,
+        "n_node_features_static": 46,
+        "name": "teacher_sed_SHUFFLED",
+        "seeds": [
+          {
+            "seed": 0,
+            "teacher_parameters": 556421
+          },
+          {
+            "seed": 1,
+            "teacher_parameters": 556421
+          },
+          {
+            "seed": 2,
+            "teacher_parameters": 556421
+          }
+        ],
+        "shuffle": true,
+        "status": "ok",
+        "students": false
+      }
+    ]
+  },
+  "split_hash": "66b97d606622666f5b1dd054f2f11a1a5d64b131709c5672d6e35ed670f6bd23",
+  "split_scheme": "cold_protein",
+  "student_global_columns": [],
+  "variants_failed": [],
+  "variants_ok": [
+    "teacher_static",
+    "teacher_dynamic",
+    "teacher_sed",
+    "teacher_sed_SHUFFLED"
+  ],
+  "wall_seconds": 25283.106850385666
+}

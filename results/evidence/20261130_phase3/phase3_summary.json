@@ -1,0 +1,16 @@
+{
+  "cohort_same": true,
+  "learning_failed_on_test": [
+    "p3_aux_no_extra",
+    "p3_aux_off",
+    "p3_aux_on",
+    "p3_aux_shuffled"
+  ],
+  "n_verdicts_predavg": 6,
+  "n_significant_predavg": 0,
+  "n_verdicts_perseed": 18,
+  "n_significant_perseed": 0,
+  "n_axes_exceeding_seed_spread": 0,
+  "n_direction_consistent": 2,
+  "n_direction_combos": 6
+}

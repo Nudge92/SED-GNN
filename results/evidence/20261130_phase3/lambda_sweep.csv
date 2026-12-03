@@ -1,0 +1,5 @@
+model,lambda,shuffled,aux_only_included,n_train_total,n_train_with_pkd,n_aux_only,best_val_mae,n_parameters,seconds,peak_vram_mib
+p3_sweep_lam0.03,0.03,False,True,2234,692,1542,1.2249,501514,217.3,659.0
+p3_sweep_lam1.0,1.0,False,True,2234,692,1542,1.2249,501514,293.3,659.0
+p3_sweep_lam0.3,0.3,False,True,2234,692,1542,1.2258,501514,411.8,659.0
+p3_sweep_lam0.1,0.1,False,True,2234,692,1542,1.226,501514,216.1,659.0

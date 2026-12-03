@@ -1,0 +1,61 @@
+model,group,gain,gain_share,metric,shap_abs_sum,shap_share,n_cols,base_mae,delta_mae,sd
+static_ligand,ecfp4,5049.519236087799,0.9339924571732496,XGBoost gain,,,,,,
+static_ligand,lig,93.3251097202301,0.0172620292087635,XGBoost gain,,,,,,
+static_ligand,st,263.53682708740234,0.0487455136179869,XGBoost gain,,,,,,
+static_ligand_md,ecfp4,4668.182266294956,0.7600546298337889,XGBoost gain,,,,,,
+static_ligand_md,has,7.659427642822266,0.0012470771511722,XGBoost gain,,,,,,
+static_ligand_md,lig,159.6497073173523,0.0259935221626361,XGBoost gain,,,,,,
+static_ligand_md,md,915.993191242218,0.1491383211248174,XGBoost gain,,,,,,
+static_ligand_md,st,390.41900634765625,0.0635664497275853,XGBoost gain,,,,,,
+static_ligand_energy,ecfp4,4522.239393487573,0.6966825104735878,XGBoost gain,,,,,,
+static_ligand_energy,en,1380.4536181092262,0.2126685052634921,XGBoost gain,,,,,,
+static_ligand_energy,has,0.0,0.0,XGBoost gain,,,,,,
+static_ligand_energy,lig,164.70495891571045,0.0253739473478764,XGBoost gain,,,,,,
+static_ligand_energy,st,423.707124710083,0.0652750369150437,XGBoost gain,,,,,,
+full_tabular,ecfp4,4738.580785393715,0.6328976157390762,XGBoost gain,,,,,,
+full_tabular,en,1245.8331440389156,0.1663968310725832,XGBoost gain,,,,,,
+full_tabular,fus,51.17903733253479,0.0068356101057568,XGBoost gain,,,,,,
+full_tabular,has,0.0,0.0,XGBoost gain,,,,,,
+full_tabular,lig,148.69586539268494,0.0198602203780872,XGBoost gain,,,,,,
+full_tabular,md,851.5416536778212,0.1137341973732804,XGBoost gain,,,,,,
+full_tabular,st,451.2901282310486,0.060275525331216,XGBoost gain,,,,,,
+static_ligand,ecfp4,,,SHAP |contribution|,0.9649353623390198,0.4042882025241852,,,,
+static_ligand,lig,,,SHAP |contribution|,0.4046791195869446,0.169552281498909,,,,
+static_ligand,st,,,SHAP |contribution|,1.017136812210083,0.4261595606803894,,,,
+static_ligand_md,ecfp4,,,SHAP |contribution|,0.548423171043396,0.2731005847454071,,,,
+static_ligand_md,has,,,SHAP |contribution|,0.0005941664567217,0.0002958795521408,,,,
+static_ligand_md,lig,,,SHAP |contribution|,0.39528688788414,0.1968426555395126,,,,
+static_ligand_md,md,,,SHAP |contribution|,0.1957813203334808,0.0974940434098243,,,,
+static_ligand_md,st,,,SHAP |contribution|,0.8680508136749268,0.432266891002655,,,,
+static_ligand_energy,ecfp4,,,SHAP |contribution|,0.5531630516052246,0.2647760510444641,,,,
+static_ligand_energy,en,,,SHAP |contribution|,0.2529773414134979,0.1210896894335746,,,,
+static_ligand_energy,has,,,SHAP |contribution|,0.0,0.0,,,,
+static_ligand_energy,lig,,,SHAP |contribution|,0.3928862512111664,0.1880582422018051,,,,
+static_ligand_energy,st,,,SHAP |contribution|,0.8901464939117432,0.4260759353637695,,,,
+full_tabular,ecfp4,,,SHAP |contribution|,0.562853991985321,0.2644918262958526,,,,
+full_tabular,en,,,SHAP |contribution|,0.1716116964817047,0.0806423872709274,,,,
+full_tabular,fus,,,SHAP |contribution|,0.0069945231080055,0.0032868101261556,,,,
+full_tabular,has,,,SHAP |contribution|,0.0,0.0,,,,
+full_tabular,lig,,,SHAP |contribution|,0.3571408092975616,0.1678247451782226,,,,
+full_tabular,md,,,SHAP |contribution|,0.1309942752122879,0.0615557767450809,,,,
+full_tabular,st,,,SHAP |contribution|,0.8984628319740295,0.4221984446048736,,,,
+static_ligand,lig,,,permutation importance (val),,,12.0,1.1077206324390387,0.0762841228532836,0.0086274878870559
+static_ligand,st,,,permutation importance (val),,,24.0,1.1077206324390387,0.2124818795342526,0.0257052102939982
+static_ligand,ecfp4,,,permutation importance (val),,,2048.0,1.1077206324390387,0.0598969447397527,0.0042385844174116
+static_ligand_md,has,,,permutation importance (val),,,1.0,1.1232871276515026,9.412286269609992e-05,0.0002198991709732
+static_ligand_md,lig,,,permutation importance (val),,,12.0,1.1232871276515026,0.0903471852742554,0.0079928822298979
+static_ligand_md,md,,,permutation importance (val),,,107.0,1.1232871276515026,0.0096826059979894,0.0044013006661918
+static_ligand_md,st,,,permutation importance (val),,,24.0,1.1232871276515026,0.1649678964466984,0.0196175249898522
+static_ligand_md,ecfp4,,,permutation importance (val),,,2048.0,1.1232871276515026,0.0371504879357553,0.0045204928301701
+static_ligand_energy,en,,,permutation importance (val),,,152.0,1.128293819408985,0.0108084454359452,0.0046980291762946
+static_ligand_energy,has,,,permutation importance (val),,,1.0,1.128293819408985,0.0,0.0
+static_ligand_energy,lig,,,permutation importance (val),,,12.0,1.128293819408985,0.0775213608009999,0.0022497482308582
+static_ligand_energy,st,,,permutation importance (val),,,24.0,1.128293819408985,0.1563926659076201,0.0129319451241191
+static_ligand_energy,ecfp4,,,permutation importance (val),,,2048.0,1.128293819408985,0.0368123899614092,0.0042489809831214
+full_tabular,en,,,permutation importance (val),,,152.0,1.1252205486680396,0.0063443999976155,0.0023029134514682
+full_tabular,fus,,,permutation importance (val),,,9.0,1.1252205486680396,0.0003030998785514,0.0002365866539551
+full_tabular,has,,,permutation importance (val),,,3.0,1.1252205486680396,0.0,0.0
+full_tabular,lig,,,permutation importance (val),,,12.0,1.1252205486680396,0.0687201675308548,0.0109290362983377
+full_tabular,md,,,permutation importance (val),,,107.0,1.1252205486680396,-0.0002078932157799,0.0030621969364703
+full_tabular,st,,,permutation importance (val),,,24.0,1.1252205486680396,0.1731785704810541,0.0165694853994294
+full_tabular,ecfp4,,,permutation importance (val),,,2048.0,1.1252205486680396,0.0318405264661,0.0062250789408294

@@ -1,0 +1,7 @@
+reason,n
+covalent_ligand_suspected,1071
+unsupported_elements,29
+mol2_relaxed_smiles_failed,26
+native_parser_crash,4
+mol2_relaxed_failed,4
+ligand_not_in_pocket,1

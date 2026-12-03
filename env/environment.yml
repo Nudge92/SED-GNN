@@ -1,0 +1,30 @@
+# CPU environment: data preparation, features, XGBoost models, every audit and
+# verdict script, the test suite and the demo app.
+#
+# These are the versions the published results were produced with
+# (Ubuntu 24.04, conda-forge). Train a GNN in env/environment-gpu.yml instead:
+# on this project one GNN epoch took 18.6 s on the GPU build and 417 s on this
+# one, so the CPU build is not a slow path, it is the wrong path.
+name: sedgnn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.15
+  - numpy=2.4.6
+  - pandas=2.3.3
+  - scipy=1.17.1
+  - scikit-learn=1.8.0
+  - py-xgboost=3.2.0
+  - pyarrow=23.0.0
+  - pyyaml=6.0.3
+  - rdkit=2024.09.2
+  - matplotlib-base=3.10.9
+  - biopython=1.87
+  - h5py=3.16.0
+  - freesasa
+  - pytest=9.2.0
+  - pip
+  - pip:
+      # CPU build of torch; the GPU environment pins a CUDA build instead.
+      - torch==2.8.0
+      - -e ..

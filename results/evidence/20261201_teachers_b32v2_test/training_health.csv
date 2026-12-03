@@ -1,0 +1,13 @@
+model,seed,학습오차_첫,학습오차_끝,돈_epoch,best_epoch,best_val_MAE
+teacher_dynamic,0,1.233,0.703,150,112,1.2028
+teacher_dynamic,1,1.2152,0.8474,57,17,1.2247
+teacher_dynamic,2,1.2735,0.7451,142,102,1.1882
+teacher_sed_SHUFFLED,0,1.2413,0.8262,64,24,1.2371
+teacher_sed_SHUFFLED,1,1.2602,0.8132,68,28,1.2334
+teacher_sed_SHUFFLED,2,1.3331,0.9001,53,13,1.235
+teacher_sed,0,1.2123,0.8552,55,15,1.2236
+teacher_sed,1,1.2383,0.7542,109,69,1.2185
+teacher_sed,2,1.3029,0.7995,57,17,1.2261
+teacher_static,0,1.2081,0.9039,51,11,1.2296
+teacher_static,1,1.3144,0.8397,57,17,1.2287
+teacher_static,2,1.2736,0.7684,87,47,1.2073

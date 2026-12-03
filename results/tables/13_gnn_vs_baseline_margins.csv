@@ -1,0 +1,29 @@
+fold,run,model,n_pairs,n_clusters,n_seeds,delta_mae_vs_static_ligand,ci_low,ci_high,p_permutation,p_bh,verdict
+external_test,"before fix (40 epochs, no early stop)",student_control__teacher_sed,107,30,3,0.2158,0.0922,0.3514,0.0012,0.0017,worse than static_ligand
+external_test,"before fix (40 epochs, no early stop)",student_distilled__teacher_sed,107,30,3,0.2239,0.1313,0.329,0.0,0.0,worse than static_ligand
+external_test,"before fix (40 epochs, no early stop)",teacher_dynamic,107,30,3,0.1901,0.0868,0.3039,0.001,0.0017,worse than static_ligand
+external_test,"before fix (40 epochs, no early stop)",teacher_sed,107,30,3,0.1488,0.0183,0.2711,0.0546,0.0546,split decision (CI only): worse than static_ligand
+external_test,"before fix (40 epochs, no early stop)",teacher_sed_SHUFFLED,107,30,3,0.1895,0.0912,0.2974,0.0014,0.0017,worse than static_ligand
+external_test,"before fix (40 epochs, no early stop)",teacher_static,107,30,3,0.2349,0.1025,0.3839,0.0008,0.0017,worse than static_ligand
+external_test,"after fix (early stop, 150 epochs)",teacher_dynamic,107,30,3,0.156,0.0454,0.2784,0.0038,0.0038,worse than static_ligand
+external_test,"after fix (early stop, 150 epochs)",teacher_sed,107,30,3,0.2412,0.1228,0.3624,0.0006,0.0008,worse than static_ligand
+external_test,"after fix (early stop, 150 epochs)",teacher_sed_SHUFFLED,107,30,3,0.3039,0.1797,0.4434,0.0,0.0,worse than static_ligand
+external_test,"after fix (early stop, 150 epochs)",teacher_static,107,30,3,0.2281,0.1208,0.3491,0.0,0.0,worse than static_ligand
+external_test,"after fix, failed seeds dropped",teacher_dynamic,107,30,3,0.156,0.0454,0.2784,0.0038,0.0038,worse than static_ligand
+external_test,"after fix, failed seeds dropped",teacher_sed,107,30,3,0.2412,0.1228,0.3624,0.0006,0.0008,worse than static_ligand
+external_test,"after fix, failed seeds dropped",teacher_sed_SHUFFLED,107,30,3,0.3039,0.1797,0.4434,0.0,0.0,worse than static_ligand
+external_test,"after fix, failed seeds dropped",teacher_static,107,30,3,0.2281,0.1208,0.3491,0.0,0.0,worse than static_ligand
+test,"before fix (40 epochs, no early stop)",student_control__teacher_sed,757,322,3,0.1753,0.1097,0.2442,0.0,0.0,worse than static_ligand
+test,"before fix (40 epochs, no early stop)",student_distilled__teacher_sed,757,322,3,0.1172,0.0525,0.1877,0.0004,0.0004,worse than static_ligand
+test,"before fix (40 epochs, no early stop)",teacher_dynamic,757,322,3,0.1416,0.0781,0.2061,0.0,0.0,worse than static_ligand
+test,"before fix (40 epochs, no early stop)",teacher_sed,757,322,3,0.1474,0.0865,0.211,0.0,0.0,worse than static_ligand
+test,"before fix (40 epochs, no early stop)",teacher_sed_SHUFFLED,757,322,3,0.1432,0.0731,0.2166,0.0,0.0,worse than static_ligand
+test,"before fix (40 epochs, no early stop)",teacher_static,757,322,3,0.1349,0.0734,0.199,0.0,0.0,worse than static_ligand
+test,"after fix (early stop, 150 epochs)",teacher_dynamic,757,322,3,0.0953,0.0389,0.1574,0.0026,0.0026,worse than static_ligand
+test,"after fix (early stop, 150 epochs)",teacher_sed,757,322,3,0.1356,0.0739,0.2015,0.0,0.0,worse than static_ligand
+test,"after fix (early stop, 150 epochs)",teacher_sed_SHUFFLED,757,322,3,0.1367,0.0656,0.2154,0.0,0.0,worse than static_ligand
+test,"after fix (early stop, 150 epochs)",teacher_static,757,322,3,0.1254,0.064,0.1917,0.0,0.0,worse than static_ligand
+test,"after fix, failed seeds dropped",teacher_dynamic,757,322,3,0.0953,0.0389,0.1574,0.0026,0.0026,worse than static_ligand
+test,"after fix, failed seeds dropped",teacher_sed,757,322,3,0.1356,0.0739,0.2015,0.0,0.0,worse than static_ligand
+test,"after fix, failed seeds dropped",teacher_sed_SHUFFLED,757,322,3,0.1367,0.0656,0.2154,0.0,0.0,worse than static_ligand
+test,"after fix, failed seeds dropped",teacher_static,757,322,3,0.1254,0.064,0.1917,0.0,0.0,worse than static_ligand

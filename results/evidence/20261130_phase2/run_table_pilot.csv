@@ -1,0 +1,5 @@
+variant,model,frames,n_train,n_val,n_test,n_external,n_parameters,seconds,peak_vram_mib,device
+A,p2_static_crystal_pilot,1,587,190,159,44,500869,27.7,395.4,cuda
+B,p2_md_summary_pilot,1,587,190,159,44,504709,30.4,395.7,cuda
+C1,p2_frame_f1_pilot,1,587,190,159,44,500998,92.6,447.1,cuda
+C6,p2_frame_f6_pilot,6,587,190,159,44,500998,210.7,1806.4,cuda

@@ -1,0 +1,21 @@
+{
+  "cohort_same": true,
+  "gate0_failed_model_fold": [
+    "p3_aux_no_extra|external_test",
+    "p3_aux_on|external_test",
+    "p3_aux_on|train",
+    "p3_aux_shuffled|external_test",
+    "p3_aux_shuffled|test",
+    "p3_aux_shuffled|train",
+    "p3_aux_shuffled|val"
+  ],
+  "n_interpretable_predavg": 2,
+  "n_not_interpretable_predavg": 4,
+  "n_verdicts_predavg": 6,
+  "n_significant_predavg": 0,
+  "n_verdicts_perseed": 18,
+  "n_significant_perseed": 0,
+  "n_axes_exceeding_seed_spread": 0,
+  "n_direction_consistent": 2,
+  "n_direction_combos": 6
+}

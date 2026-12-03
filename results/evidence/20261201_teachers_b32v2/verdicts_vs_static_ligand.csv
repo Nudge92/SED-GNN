@@ -1,0 +1,15 @@
+실행,model,n짝,군집,시드수,차이,CI하,CI상,p순열,p_BH,판정
+옛,student_control__teacher_sed,107,30,3,0.2158,0.0922,0.3514,0.0012,0.0017,static_ligand 보다 못함
+옛,student_distilled__teacher_sed,107,30,3,0.2239,0.1313,0.329,0.0,0.0,static_ligand 보다 못함
+옛,teacher_dynamic,107,30,3,0.1901,0.0868,0.3039,0.001,0.0017,static_ligand 보다 못함
+옛,teacher_sed,107,30,3,0.1488,0.0183,0.2711,0.0546,0.0546,엇갈림(CI만): static_ligand 보다 못함
+옛,teacher_sed_SHUFFLED,107,30,3,0.1895,0.0912,0.2974,0.0014,0.0017,static_ligand 보다 못함
+옛,teacher_static,107,30,3,0.2349,0.1025,0.3839,0.0008,0.0017,static_ligand 보다 못함
+새(전체시드),teacher_dynamic,107,30,3,0.156,0.0454,0.2784,0.0038,0.0038,static_ligand 보다 못함
+새(전체시드),teacher_sed,107,30,3,0.2412,0.1228,0.3624,0.0006,0.0008,static_ligand 보다 못함
+새(전체시드),teacher_sed_SHUFFLED,107,30,3,0.3039,0.1797,0.4434,0.0,0.0,static_ligand 보다 못함
+새(전체시드),teacher_static,107,30,3,0.2281,0.1208,0.3491,0.0,0.0,static_ligand 보다 못함
+새(실패시드 제외),teacher_dynamic,107,30,3,0.156,0.0454,0.2784,0.0038,0.0038,static_ligand 보다 못함
+새(실패시드 제외),teacher_sed,107,30,3,0.2412,0.1228,0.3624,0.0006,0.0008,static_ligand 보다 못함
+새(실패시드 제외),teacher_sed_SHUFFLED,107,30,3,0.3039,0.1797,0.4434,0.0,0.0,static_ligand 보다 못함
+새(실패시드 제외),teacher_static,107,30,3,0.2281,0.1208,0.3491,0.0,0.0,static_ligand 보다 못함

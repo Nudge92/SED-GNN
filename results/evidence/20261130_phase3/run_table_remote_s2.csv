@@ -1,0 +1,2 @@
+model,lambda,shuffled,aux_only_included,n_train_total,n_train_with_pkd,n_aux_only,best_val_mae,n_parameters,seconds,peak_vram_mib
+p3_aux_no_extra_remote_s2,0.03,False,False,692,692,0,1.2112,501514,734.8,630.3
